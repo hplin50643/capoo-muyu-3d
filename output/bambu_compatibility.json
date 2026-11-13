@@ -1,0 +1,328 @@
+{
+  "Capoo_Muyu": {
+    "strict_warnings": 0,
+    "objects": 3,
+    "parts": 7,
+    "colors": [
+      "#58C4E8",
+      "#17222D",
+      "#F34F70",
+      "#D5A067",
+      "#FFF9ED"
+    ],
+    "build_transforms": [
+      "1 0 0 0 1 0 0 0 1 55 52 0",
+      "1 0 0 0 1 0 0 0 1 132 5 0",
+      "1 0 0 0 1 0 0 0 1 58 136 3"
+    ],
+    "part_assignments": [
+      {
+        "name": "Heart_Pink",
+        "extruder": "3"
+      },
+      {
+        "name": "Handle_Wood",
+        "extruder": "4"
+      },
+      {
+        "name": "Smile_White",
+        "extruder": "5"
+      },
+      {
+        "name": "Body_Blue",
+        "extruder": "1"
+      },
+      {
+        "name": "Eyes_Mouth_Black",
+        "extruder": "2"
+      },
+      {
+        "name": "Tongue_Drop_Pink",
+        "extruder": "3"
+      },
+      {
+        "name": "Cap_Blue",
+        "extruder": "inherited"
+      }
+    ],
+    "gcode_present": false,
+    "max_world_bbox_error_mm": 3.739999999474719e-06,
+    "world_part_bounds_mm": {
+      "Body_Blue": [
+        [
+          5.012077300000001,
+          6.000070613695996,
+          0.0
+        ],
+        [
+          104.9879227,
+          97.999521213696,
+          94.9401092
+        ]
+      ],
+      "Eyes_Mouth_Black": [
+        [
+          23.2017708,
+          6.978925739999997,
+          45.8842659
+        ],
+        [
+          86.79822920000001,
+          21.314874679999996,
+          61.1157341
+        ]
+      ],
+      "Tongue_Drop_Pink": [
+        [
+          61.19999981,
+          6.618957469999996,
+          38.90000345
+        ],
+        [
+          68.80000019,
+          11.913925129999997,
+          55.30000116
+        ]
+      ],
+      "Heart_Pink": [
+        [
+          115.0006542,
+          5.001642799999999,
+          0.0
+        ],
+        [
+          148.99934580000001,
+          32.7592083,
+          19.84698868
+        ]
+      ],
+      "Handle_Wood": [
+        [
+          127.20024061,
+          31.016565299999996,
+          5.05018758
+        ],
+        [
+          136.79975939,
+          154.9999981,
+          14.64981126
+        ]
+      ],
+      "Smile_White": [
+        [
+          125.50632238,
+          17.60140281,
+          17.997944831999998
+        ],
+        [
+          138.49367762,
+          24.704984239999998,
+          19.963461875999997
+        ]
+      ],
+      "Cap_Blue": [
+        [
+          30.25,
+          108.25,
+          0.0
+        ],
+        [
+          85.75,
+          163.75,
+          6.0
+        ]
+      ]
+    },
+    "final_project_cli_reload_exit_code": 0,
+    "final_file_orca_reload_verified": true,
+    "final_reload_world_bbox_error_mm": 3.800000001774606e-06,
+    "final_reload_objects_parts_palette_match": true,
+    "profile_note": "Orca-generated generic defaults are not a user-specific printer profile. Select actual printer and material settings before slicing. No G-code; no physical print test.",
+    "resolved_validation_issue": "Earlier -24 FILE_VERSION_NOT_SUPPORTED was caused by Orca export advertising BambuStudio 2.8 after removing nonstandard unqualified OrcaSlicer metadata for strict validation. Application is now accurately OrcaSlicer-2.5.0; strict parse and actual final-file CLI reload both pass."
+  },
+  "Capoo_Body": {
+    "strict_warnings": 0,
+    "objects": 1,
+    "parts": 3,
+    "colors": [
+      "#58C4E8",
+      "#17222D",
+      "#F34F70"
+    ],
+    "build_transforms": [
+      "1 0 0 0 1 0 0 0 1 0 0 0"
+    ],
+    "part_assignments": [
+      {
+        "name": "Body_Blue",
+        "extruder": "1"
+      },
+      {
+        "name": "Eyes_Mouth_Black",
+        "extruder": "2"
+      },
+      {
+        "name": "Tongue_Drop_Pink",
+        "extruder": "3"
+      }
+    ],
+    "gcode_present": false,
+    "max_world_bbox_error_mm": 3.739999996810184e-06,
+    "world_part_bounds_mm": {
+      "Body_Blue": [
+        [
+          -49.9879227,
+          -45.999929386304004,
+          0.0
+        ],
+        [
+          49.9879227,
+          45.999521213696,
+          94.9401092
+        ]
+      ],
+      "Eyes_Mouth_Black": [
+        [
+          -31.7982292,
+          -45.021074260000006,
+          45.8842659
+        ],
+        [
+          31.7982292,
+          -30.685125320000004,
+          61.1157341
+        ]
+      ],
+      "Tongue_Drop_Pink": [
+        [
+          6.19999981,
+          -45.38104253,
+          38.90000345
+        ],
+        [
+          13.80000019,
+          -40.086074870000004,
+          55.30000116
+        ]
+      ]
+    },
+    "final_project_cli_reload_exit_code": 0,
+    "final_file_orca_reload_verified": true,
+    "final_reload_world_bbox_error_mm": 3.7300000030882074e-06,
+    "final_reload_objects_parts_palette_match": true,
+    "profile_note": "Orca-generated generic defaults are not a user-specific printer profile. Select actual printer and material settings before slicing. No G-code; no physical print test.",
+    "resolved_validation_issue": "Earlier -24 FILE_VERSION_NOT_SUPPORTED was caused by Orca export advertising BambuStudio 2.8 after removing nonstandard unqualified OrcaSlicer metadata for strict validation. Application is now accurately OrcaSlicer-2.5.0; strict parse and actual final-file CLI reload both pass."
+  },
+  "Heart_Mallet": {
+    "strict_warnings": 0,
+    "objects": 1,
+    "parts": 3,
+    "colors": [
+      "#F34F70",
+      "#D5A067",
+      "#FFF9ED"
+    ],
+    "build_transforms": [
+      "1 0 0 0 1 0 0 0 1 0 0 0"
+    ],
+    "part_assignments": [
+      {
+        "name": "Heart_Pink",
+        "extruder": "1"
+      },
+      {
+        "name": "Handle_Wood",
+        "extruder": "2"
+      },
+      {
+        "name": "Smile_White",
+        "extruder": "3"
+      }
+    ],
+    "gcode_present": false,
+    "max_world_bbox_error_mm": 1.900000000887303e-06,
+    "world_part_bounds_mm": {
+      "Heart_Pink": [
+        [
+          -16.9993458,
+          0.0016427999999990561,
+          0.0
+        ],
+        [
+          16.9993458,
+          27.759208299999997,
+          19.84698868
+        ]
+      ],
+      "Handle_Wood": [
+        [
+          -4.79975939,
+          26.016565299999996,
+          5.05018758
+        ],
+        [
+          4.79975939,
+          149.9999981,
+          14.64981126
+        ]
+      ],
+      "Smile_White": [
+        [
+          -6.49367762,
+          12.60140281,
+          17.997944831999998
+        ],
+        [
+          6.49367762,
+          19.704984239999998,
+          19.963461875999997
+        ]
+      ]
+    },
+    "final_project_cli_reload_exit_code": 0,
+    "final_file_orca_reload_verified": true,
+    "final_reload_world_bbox_error_mm": 3.800000001774606e-06,
+    "final_reload_objects_parts_palette_match": true,
+    "profile_note": "Orca-generated generic defaults are not a user-specific printer profile. Select actual printer and material settings before slicing. No G-code; no physical print test.",
+    "resolved_validation_issue": "Earlier -24 FILE_VERSION_NOT_SUPPORTED was caused by Orca export advertising BambuStudio 2.8 after removing nonstandard unqualified OrcaSlicer metadata for strict validation. Application is now accurately OrcaSlicer-2.5.0; strict parse and actual final-file CLI reload both pass."
+  },
+  "Bottom_Cap": {
+    "strict_warnings": 0,
+    "objects": 1,
+    "parts": 1,
+    "colors": [
+      "#58C4E8"
+    ],
+    "build_transforms": [
+      "1 0 0 0 1 0 0 0 1 0 0 3"
+    ],
+    "part_assignments": [
+      {
+        "name": "Cap_Blue",
+        "extruder": "inherited"
+      }
+    ],
+    "gcode_present": false,
+    "max_world_bbox_error_mm": 0.0,
+    "world_part_bounds_mm": {
+      "Cap_Blue": [
+        [
+          -27.75,
+          -27.75,
+          0.0
+        ],
+        [
+          27.75,
+          27.75,
+          6.0
+        ]
+      ]
+    },
+    "final_project_cli_reload_exit_code": 0,
+    "final_file_orca_reload_verified": true,
+    "final_reload_world_bbox_error_mm": 0.0,
+    "final_reload_objects_parts_palette_match": true,
+    "profile_note": "Orca-generated generic defaults are not a user-specific printer profile. Select actual printer and material settings before slicing. No G-code; no physical print test.",
+    "resolved_validation_issue": "Earlier -24 FILE_VERSION_NOT_SUPPORTED was caused by Orca export advertising BambuStudio 2.8 after removing nonstandard unqualified OrcaSlicer metadata for strict validation. Application is now accurately OrcaSlicer-2.5.0; strict parse and actual final-file CLI reload both pass."
+  }
+}

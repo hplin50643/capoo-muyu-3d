@@ -1,0 +1,903 @@
+{
+  "method": "Weighted least-squares pinhole/orthographic registration; no gap landmarks. Source photographs uncalibrated; estimated camera and reconstruction errors remain.",
+  "selected_model": "orthographic",
+  "selection_reason": "Perspective adds an unidentifiable distance parameter without material residual improvement; use the simpler orthographic approximation.",
+  "reference_crop_coordinates": {
+    "a": "1040x1024 crop from original (1650,880,4250,3440), resize 0.4",
+    "b": "910x970 original crop (460,1140,1370,2110)"
+  },
+  "fixed_face_xyz_mm": {
+    "eye_left": [
+      -26.0,
+      -36.582913832848,
+      53.5
+    ],
+    "eye_right": [
+      26.0,
+      -36.582913832848,
+      53.5
+    ],
+    "mouth_left": [
+      -8.28,
+      -42.906234534198326,
+      53.0
+    ],
+    "mouth_middle": [
+      0.0,
+      -43.700151829169805,
+      52.2
+    ],
+    "mouth_right": [
+      9.0,
+      -43.214999971947954,
+      51.8
+    ],
+    "drop": [
+      12.0,
+      -45.248322030949225,
+      38.4
+    ]
+  },
+  "results": {
+    "a": {
+      "original": {
+        "parameters": {
+          "yaw": -25.0,
+          "elevation": 5.0,
+          "roll": 0.0,
+          "inverse_distance_per_mm": 0.0,
+          "pixels_per_mm_at_target": 9.288055889415196,
+          "translation_x": 530.6021023592726,
+          "translation_y": 458.27212587788404
+        },
+        "target_mm": [
+          0.0,
+          0.0,
+          47.5
+        ],
+        "distance_mm": null,
+        "weighted_cost": 141.22472677410954,
+        "face_rmse_pixels": 18.477023970853782,
+        "landmarks": [
+          {
+            "name": "eye_left",
+            "reference": [
+              445.127189,
+              447.26822
+            ],
+            "predicted": [
+              455.33731661698306,
+              438.49030717816504
+            ],
+            "error_pixels": 13.46471163682367
+          },
+          {
+            "name": "eye_right",
+            "reference": [
+              899.333727,
+              436.236718
+            ],
+            "predicted": [
+              893.0648603254307,
+              420.70045123125453
+            ],
+            "error_pixels": 16.753336219784696
+          },
+          {
+            "name": "mouth_left",
+            "reference": [
+              620,
+              449
+            ],
+            "predicted": [
+              629.3223385895734,
+              441.6936132759185
+            ],
+            "error_pixels": 11.844377727026606
+          },
+          {
+            "name": "mouth_middle",
+            "reference": [
+              700,
+              438
+            ],
+            "predicted": [
+              702.1383972612864,
+              446.8455580955336
+            ],
+            "error_pixels": 9.100364875571584
+          },
+          {
+            "name": "mouth_right",
+            "reference": [
+              770,
+              445
+            ],
+            "predicted": [
+              775.9945660999584,
+              447.1116914757899
+            ],
+            "error_pixels": 6.355632432393689
+          },
+          {
+            "name": "drop",
+            "reference": [
+              821.797651,
+              537.431798
+            ],
+            "predicted": [
+              809.2294814528605,
+              571.563467765347
+            ],
+            "error_pixels": 36.372101489140704
+          }
+        ],
+        "bbox_predicted": [
+          66.97153215893763,
+          8.370322965343235,
+          994.2806266531416,
+          924.059313421792
+        ],
+        "ear_tops_predicted": {
+          "left": [
+            299.3073403855381,
+            27.565816520579176
+          ]
+        }
+      },
+      "orthographic": {
+        "parameters": {
+          "yaw": -25.515723896557876,
+          "elevation": -4.402112688448419,
+          "roll": -4.329015519573303,
+          "inverse_distance_per_mm": 0.0,
+          "pixels_per_mm_at_target": 9.475486198200587,
+          "translation_x": 527.521641258731,
+          "translation_y": 523.7386529110004
+        },
+        "target_mm": [
+          0.0,
+          0.0,
+          47.5
+        ],
+        "distance_mm": null,
+        "weighted_cost": 68.14879186709837,
+        "face_rmse_pixels": 14.216130198681151,
+        "landmarks": [
+          {
+            "name": "eye_left",
+            "reference": [
+              445.127189,
+              447.26822
+            ],
+            "predicted": [
+              448.0082275976617,
+              440.6611928584813
+            ],
+            "error_pixels": 7.207856203475569
+          },
+          {
+            "name": "eye_right",
+            "reference": [
+              899.333727,
+              436.236718
+            ],
+            "predicted": [
+              892.6376747042389,
+              423.34058857707913
+            ],
+            "error_pixels": 14.530907419713769
+          },
+          {
+            "name": "mouth_left",
+            "reference": [
+              620,
+              449
+            ],
+            "predicted": [
+              625.3034836367717,
+              433.3823987216116
+            ],
+            "error_pixels": 16.493526256571833
+          },
+          {
+            "name": "mouth_middle",
+            "reference": [
+              700,
+              438
+            ],
+            "predicted": [
+              699.8645925953573,
+              437.39667348770627
+            ],
+            "error_pixels": 0.6183348976635511
+          },
+          {
+            "name": "mouth_right",
+            "reference": [
+              770,
+              445
+            ],
+            "predicted": [
+              775.1544098018248,
+              438.6341098358464
+            ],
+            "error_pixels": 8.191001036943867
+          },
+          {
+            "name": "drop",
+            "reference": [
+              821.797651,
+              537.431798
+            ],
+            "predicted": [
+              818.5370038024603,
+              561.9133547501112
+            ],
+            "error_pixels": 24.697741618531495
+          }
+        ],
+        "bbox_predicted": [
+          63.70426493267212,
+          67.73258407986486,
+          1010.365765104411,
+          1003.9552479418437
+        ],
+        "ear_tops_predicted": {
+          "left": [
+            264.3763507314703,
+            86.15869759180873
+          ]
+        }
+      },
+      "perspective": {
+        "parameters": {
+          "yaw": -25.51572383599129,
+          "elevation": -4.402113295845076,
+          "roll": -4.329015499235358,
+          "inverse_distance_per_mm": 4.9418309172408594e-24,
+          "pixels_per_mm_at_target": 9.475486204051483,
+          "translation_x": 527.5216417247262,
+          "translation_y": 523.738656166385
+        },
+        "target_mm": [
+          0.0,
+          0.0,
+          47.5
+        ],
+        "distance_mm": null,
+        "weighted_cost": 68.14879186709845,
+        "face_rmse_pixels": 14.216130179119716,
+        "landmarks": [
+          {
+            "name": "eye_left",
+            "reference": [
+              445.127189,
+              447.26822
+            ],
+            "predicted": [
+              448.0082272721177,
+              440.6611917041744
+            ],
+            "error_pixels": 7.20785713143974
+          },
+          {
+            "name": "eye_right",
+            "reference": [
+              899.333727,
+              436.236718
+            ],
+            "predicted": [
+              892.63767504973,
+              423.3405897539868
+            ],
+            "error_pixels": 14.530906216005018
+          },
+          {
+            "name": "mouth_left",
+            "reference": [
+              620,
+              449
+            ],
+            "predicted": [
+              625.3034834557152,
+              433.3823977984871
+            ],
+            "error_pixels": 16.493527072453173
+          },
+          {
+            "name": "mouth_middle",
+            "reference": [
+              700,
+              438
+            ],
+            "predicted": [
+              699.8645925080114,
+              437.3966728638751
+            ],
+            "error_pixels": 0.61833552548057
+          },
+          {
+            "name": "mouth_right",
+            "reference": [
+              770,
+              445
+            ],
+            "predicted": [
+              775.1544098355503,
+              438.6341096579983
+            ],
+            "error_pixels": 8.191001196386674
+          },
+          {
+            "name": "drop",
+            "reference": [
+              821.797651,
+              537.431798
+            ],
+            "predicted": [
+              818.5370038016835,
+              561.9133545042253
+            ],
+            "error_pixels": 24.69774137490036
+          }
+        ],
+        "bbox_predicted": [
+          63.704265052015444,
+          67.73258873883282,
+          1010.3657658237835,
+          1003.9552531148158
+        ],
+        "ear_tops_predicted": {
+          "left": [
+            264.3763510047497,
+            86.15869965454834
+          ]
+        }
+      },
+      "face_only_perspective": {
+        "parameters": {
+          "yaw": -19.888534160635302,
+          "elevation": -18.944236180587,
+          "roll": -8.598218215436031,
+          "inverse_distance_per_mm": 7.66500495178939e-05,
+          "pixels_per_mm_at_target": 9.15715440144674,
+          "translation_x": 583.848240112339,
+          "translation_y": 614.825211226271
+        },
+        "target_mm": [
+          0.0,
+          0.0,
+          47.5
+        ],
+        "distance_mm": 13046.305987924386,
+        "weighted_cost": 13.18409464148556,
+        "face_rmse_pixels": 9.51853939391313,
+        "landmarks": [
+          {
+            "name": "eye_left",
+            "reference": [
+              445.127189,
+              447.26822
+            ],
+            "predicted": [
+              447.7640388281918,
+              452.2721850067965
+            ],
+            "error_pixels": 5.656203921861332
+          },
+          {
+            "name": "eye_right",
+            "reference": [
+              899.333727,
+              436.236718
+            ],
+            "predicted": [
+              899.3089793220571,
+              437.5101543230255
+            ],
+            "error_pixels": 1.2736767707563497
+          },
+          {
+            "name": "mouth_left",
+            "reference": [
+              620,
+              449
+            ],
+            "predicted": [
+              619.3090884473781,
+              430.9729841047122
+            ],
+            "error_pixels": 18.04025113080482
+          },
+          {
+            "name": "mouth_middle",
+            "reference": [
+              700,
+              438
+            ],
+            "predicted": [
+              694.4185300084922,
+              432.9095154966348
+            ],
+            "error_pixels": 7.554193520495956
+          },
+          {
+            "name": "mouth_right",
+            "reference": [
+              770,
+              445
+            ],
+            "predicted": [
+              771.8090167360058,
+              435.36632998991035
+            ],
+            "error_pixels": 9.802047715373032
+          },
+          {
+            "name": "drop",
+            "reference": [
+              821.797651,
+              537.431798
+            ],
+            "predicted": [
+              820.792357539676,
+              542.9448192112221
+            ],
+            "error_pixels": 5.6039287840546
+          }
+        ],
+        "bbox_predicted": [
+          140.265697812515,
+          199.23152744459207,
+          1060.1260582191987,
+          1123.5042509123214
+        ],
+        "ear_tops_predicted": {
+          "left": [
+            283.5242199663205,
+            214.75261488233275
+          ]
+        }
+      }
+    },
+    "b": {
+      "original": {
+        "parameters": {
+          "yaw": 12.0,
+          "elevation": 15.0,
+          "roll": 8.0,
+          "inverse_distance_per_mm": 0.0,
+          "pixels_per_mm_at_target": 8.736745824889601,
+          "translation_x": 477.2759257219765,
+          "translation_y": 449.0065713287897
+        },
+        "target_mm": [
+          0.0,
+          0.0,
+          47.5
+        ],
+        "distance_mm": null,
+        "weighted_cost": 89.7853337844697,
+        "face_rmse_pixels": 18.739948603398947,
+        "landmarks": [
+          {
+            "name": "eye_left",
+            "reference": [
+              182.058899,
+              438.284841
+            ],
+            "predicted": [
+              188.92860094182168,
+              426.7165125363399
+            ],
+            "error_pixels": 13.454331206440413
+          },
+          {
+            "name": "eye_right",
+            "reference": [
+              642.06592,
+              510.008842
+            ],
+            "predicted": [
+              625.5845131160955,
+              512.77190211587
+            ],
+            "error_pixels": 16.71141149265152
+          },
+          {
+            "name": "mouth_left",
+            "reference": [
+              306,
+              490
+            ],
+            "predicted": [
+              323.8194217749679,
+              472.4713941923675
+            ],
+            "error_pixels": 24.995675905115444
+          },
+          {
+            "name": "mouth_middle",
+            "reference": [
+              379,
+              503
+            ],
+            "predicted": [
+              390.73640563321226,
+              494.39780580927584
+            ],
+            "error_pixels": 14.551321661011585
+          },
+          {
+            "name": "mouth_right",
+            "reference": [
+              454,
+              517
+            ],
+            "predicted": [
+              466.86370257186474,
+              511.6947973665426
+            ],
+            "error_pixels": 13.91474106260848
+          },
+          {
+            "name": "drop",
+            "reference": [
+              480.458425,
+              609.221486
+            ],
+            "predicted": [
+              472.03380636153184,
+              632.5818101754053
+            ],
+            "error_pixels": 24.83302125766512
+          }
+        ],
+        "bbox_predicted": [
+          23.69030008175173,
+          -0.013587452805779776,
+          903.8151444087264,
+          930.8428785379342
+        ],
+        "ear_tops_predicted": {
+          "left": [
+            287.83245326816507,
+            -0.013587452805779776
+          ],
+          "right": [
+            758.6604335823171,
+            92.69993800265394
+          ]
+        }
+      },
+      "orthographic": {
+        "parameters": {
+          "yaw": 11.689195646244828,
+          "elevation": 10.214329431775274,
+          "roll": 5.751863718032647,
+          "inverse_distance_per_mm": 0.0,
+          "pixels_per_mm_at_target": 8.875044373162092,
+          "translation_x": 471.1288125021659,
+          "translation_y": 473.62755082271883
+        },
+        "target_mm": [
+          0.0,
+          0.0,
+          47.5
+        ],
+        "distance_mm": null,
+        "weighted_cost": 59.35102747825655,
+        "face_rmse_pixels": 16.713747428860216,
+        "landmarks": [
+          {
+            "name": "eye_left",
+            "reference": [
+              182.058899,
+              438.284841
+            ],
+            "predicted": [
+              181.28458825484876,
+              440.0945881288055
+            ],
+            "error_pixels": 1.968436384615113
+          },
+          {
+            "name": "eye_right",
+            "reference": [
+              642.06592,
+              510.008842
+            ],
+            "predicted": [
+              629.2787311954205,
+              501.88456664835417
+            ],
+            "error_pixels": 15.14978704514765
+          },
+          {
+            "name": "mouth_left",
+            "reference": [
+              306,
+              490
+            ],
+            "predicted": [
+              321.22007537152444,
+              474.0527199413651
+            ],
+            "error_pixels": 22.044646415477352
+          },
+          {
+            "name": "mouth_middle",
+            "reference": [
+              379,
+              503
+            ],
+            "predicted": [
+              390.3112483434111,
+              491.9182541330668
+            ],
+            "error_pixels": 15.83506964132495
+          },
+          {
+            "name": "mouth_right",
+            "reference": [
+              454,
+              517
+            ],
+            "predicted": [
+              468.44144910463234,
+              505.4323238487975
+            ],
+            "error_pixels": 18.50315064470872
+          },
+          {
+            "name": "drop",
+            "reference": [
+              480.458425,
+              609.221486
+            ],
+            "predicted": [
+              478.605602441802,
+              628.2001563443315
+            ],
+            "error_pixels": 19.068898223834918
+          }
+        ],
+        "bbox_predicted": [
+          14.692034333094455,
+          24.11987670853688,
+          904.3328501184557,
+          946.4606731974418
+        ],
+        "ear_tops_predicted": {
+          "left": [
+            260.6626338951023,
+            24.11987670853688
+          ],
+          "right": [
+            743.2859829045208,
+            90.64605825099477
+          ]
+        }
+      },
+      "perspective": {
+        "parameters": {
+          "yaw": 11.648429222123188,
+          "elevation": 11.141331163224766,
+          "roll": 5.601604991639626,
+          "inverse_distance_per_mm": 0.00023825587226627024,
+          "pixels_per_mm_at_target": 8.807848835504842,
+          "translation_x": 471.2381723277754,
+          "translation_y": 467.71641784135295
+        },
+        "target_mm": [
+          0.0,
+          0.0,
+          47.5
+        ],
+        "distance_mm": 4197.168323651721,
+        "weighted_cost": 59.31217342723099,
+        "face_rmse_pixels": 16.551490741298622,
+        "landmarks": [
+          {
+            "name": "eye_left",
+            "reference": [
+              182.058899,
+              438.284841
+            ],
+            "predicted": [
+              181.10158958646485,
+              439.4565254826565
+            ],
+            "error_pixels": 1.5130386115830292
+          },
+          {
+            "name": "eye_right",
+            "reference": [
+              642.06592,
+              510.008842
+            ],
+            "predicted": [
+              629.5084988630963,
+              501.5700907210811
+            ],
+            "error_pixels": 15.1294860704854
+          },
+          {
+            "name": "mouth_left",
+            "reference": [
+              306,
+              490
+            ],
+            "predicted": [
+              320.6919689027135,
+              474.40462877214264
+            ],
+            "error_pixels": 21.42590847485775
+          },
+          {
+            "name": "mouth_middle",
+            "reference": [
+              379,
+              503
+            ],
+            "predicted": [
+              389.91797780247686,
+              492.45615881472327
+            ],
+            "error_pixels": 15.178103512485189
+          },
+          {
+            "name": "mouth_right",
+            "reference": [
+              454,
+              517
+            ],
+            "predicted": [
+              468.2837310334724,
+              505.9815519813296
+            ],
+            "error_pixels": 18.03971088949945
+          },
+          {
+            "name": "drop",
+            "reference": [
+              480.458425,
+              609.221486
+            ],
+            "predicted": [
+              478.81662807179316,
+              629.0948197319062
+            ],
+            "error_pixels": 19.94103534857682
+          }
+        ],
+        "bbox_predicted": [
+          18.913385195969965,
+          22.166969555062053,
+          901.18778967366,
+          941.4648354718739
+        ],
+        "ear_tops_predicted": {
+          "left": [
+            261.0854541225481,
+            22.166969555062053
+          ],
+          "right": [
+            744.1068026482501,
+            87.45929676231412
+          ]
+        }
+      },
+      "face_only_perspective": {
+        "parameters": {
+          "yaw": 11.522972017904433,
+          "elevation": 44.032880403735504,
+          "roll": -0.06979806844742201,
+          "inverse_distance_per_mm": 0.005999999999999999,
+          "pixels_per_mm_at_target": 7.257215621277733,
+          "translation_x": 463.0570603245928,
+          "translation_y": 279.31061487981043
+        },
+        "target_mm": [
+          0.0,
+          0.0,
+          47.5
+        ],
+        "distance_mm": 166.66666666666669,
+        "weighted_cost": 46.924129746383436,
+        "face_rmse_pixels": 14.915938642985038,
+        "landmarks": [
+          {
+            "name": "eye_left",
+            "reference": [
+              182.058899,
+              438.284841
+            ],
+            "predicted": [
+              180.92493368676264,
+              425.97330275010086
+            ],
+            "error_pixels": 12.363650407964247
+          },
+          {
+            "name": "eye_right",
+            "reference": [
+              642.06592,
+              510.008842
+            ],
+            "predicted": [
+              628.5615236195275,
+              499.31012527468346
+            ],
+            "error_pixels": 17.228791634049287
+          },
+          {
+            "name": "mouth_left",
+            "reference": [
+              306,
+              490
+            ],
+            "predicted": [
+              312.5090743779964,
+              497.5052225023974
+            ],
+            "error_pixels": 9.934606890500554
+          },
+          {
+            "name": "mouth_middle",
+            "reference": [
+              379,
+              503
+            ],
+            "predicted": [
+              383.7309197472585,
+              520.0416418541777
+            ],
+            "error_pixels": 17.686128992548383
+          },
+          {
+            "name": "mouth_right",
+            "reference": [
+              454,
+              517
+            ],
+            "predicted": [
+              465.0697020641636,
+              532.2323328579673
+            ],
+            "error_pixels": 18.829823899475503
+          },
+          {
+            "name": "drop",
+            "reference": [
+              480.458425,
+              609.221486
+            ],
+            "predicted": [
+              487.06529623496795,
+              617.9112301054025
+            ],
+            "error_pixels": 10.916153174668475
+          }
+        ],
+        "bbox_predicted": [
+          92.27751520120063,
+          -67.43602573049259,
+          854.4573421342864,
+          685.1051597356128
+        ],
+        "ear_tops_predicted": {
+          "left": [
+            224.17082602930347,
+            -67.46192672674562
+          ],
+          "right": [
+            706.0039983345472,
+            -18.869373019569252
+          ]
+        }
+      }
+    }
+  }
+}

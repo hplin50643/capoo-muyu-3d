@@ -1,0 +1,324 @@
+{
+  "slicer": "PrusaSlicer 2.9.7 portable CLI",
+  "printer_profile_validated": false,
+  "native_files": [
+    {
+      "file": "Bottom_Cap_Prusa.3mf",
+      "assembly_count": 1,
+      "color_volumes": {
+        "Cap_Blue": {
+          "bounds_mm": [
+            [
+              -27.75,
+              -27.75,
+              0.0
+            ],
+            [
+              27.75,
+              27.75,
+              6.0
+            ]
+          ],
+          "extruder": 1,
+          "triangles": 1532
+        }
+      },
+      "palette": [
+        "#58C4E8"
+      ],
+      "palette_readback_matches": true,
+      "max_world_bounds_error_mm": 0.0,
+      "lib3mf_strict_warnings": [],
+      "prusa_exit_code": 0
+    },
+    {
+      "file": "Capoo_Body_Prusa.3mf",
+      "assembly_count": 1,
+      "color_volumes": {
+        "Body_Blue": {
+          "bounds_mm": [
+            [
+              -49.987921,
+              -45.999932,
+              0.0
+            ],
+            [
+              49.987921,
+              45.999522,
+              94.940106
+            ]
+          ],
+          "extruder": 1,
+          "triangles": 84118
+        },
+        "Eyes_Mouth_Black": {
+          "bounds_mm": [
+            [
+              -31.79823,
+              -45.021078,
+              45.884265
+            ],
+            [
+              31.79823,
+              -30.685128,
+              61.115735
+            ]
+          ],
+          "extruder": 2,
+          "triangles": 5812
+        },
+        "Tongue_Drop_Pink": {
+          "bounds_mm": [
+            [
+              6.2,
+              -45.381044,
+              38.9
+            ],
+            [
+              13.8,
+              -40.086076,
+              55.3
+            ]
+          ],
+          "extruder": 3,
+          "triangles": 2856
+        }
+      },
+      "palette": [
+        "#58C4E8",
+        "#17222D",
+        "#F34F70"
+      ],
+      "palette_readback_matches": true,
+      "max_world_bounds_error_mm": 5.600000001493299e-06,
+      "lib3mf_strict_warnings": [],
+      "prusa_exit_code": 0
+    },
+    {
+      "file": "Capoo_Muyu_Prusa.3mf",
+      "assembly_count": 3,
+      "color_volumes": {
+        "Body_Blue": {
+          "bounds_mm": [
+            [
+              5.012079,
+              6.000068,
+              0.0
+            ],
+            [
+              104.987921,
+              97.999522,
+              94.940106
+            ]
+          ],
+          "extruder": 1,
+          "triangles": 84118
+        },
+        "Eyes_Mouth_Black": {
+          "bounds_mm": [
+            [
+              23.20177,
+              6.978922,
+              45.884265
+            ],
+            [
+              86.79823,
+              21.314872,
+              61.115735
+            ]
+          ],
+          "extruder": 2,
+          "triangles": 5812
+        },
+        "Tongue_Drop_Pink": {
+          "bounds_mm": [
+            [
+              61.2,
+              6.618956,
+              38.9
+            ],
+            [
+              68.8,
+              11.913924,
+              55.3
+            ]
+          ],
+          "extruder": 3,
+          "triangles": 2856
+        },
+        "Heart_Pink": {
+          "bounds_mm": [
+            [
+              115.000654,
+              5.00164327,
+              0.0
+            ],
+            [
+              148.999346,
+              32.759209,
+              19.846988
+            ]
+          ],
+          "extruder": 3,
+          "triangles": 31878
+        },
+        "Handle_Wood": {
+          "bounds_mm": [
+            [
+              127.20024,
+              31.016567,
+              5.0501881
+            ],
+            [
+              136.79976,
+              155.0,
+              14.649812
+            ]
+          ],
+          "extruder": 4,
+          "triangles": 5916
+        },
+        "Smile_White": {
+          "bounds_mm": [
+            [
+              125.506322,
+              17.601403,
+              17.997944
+            ],
+            [
+              138.493678,
+              24.704984,
+              19.96346
+            ]
+          ],
+          "extruder": 5,
+          "triangles": 1056
+        },
+        "Cap_Blue": {
+          "bounds_mm": [
+            [
+              30.25,
+              108.25,
+              0.0
+            ],
+            [
+              85.75,
+              163.75,
+              6.0
+            ]
+          ],
+          "extruder": 1,
+          "triangles": 1532
+        }
+      },
+      "palette": [
+        "#58C4E8",
+        "#17222D",
+        "#F34F70",
+        "#D5A067",
+        "#FFF9ED"
+      ],
+      "palette_readback_matches": true,
+      "max_world_bounds_error_mm": 1.0000000003174137e-05,
+      "lib3mf_strict_warnings": [],
+      "prusa_exit_code": 0
+    },
+    {
+      "file": "Heart_Mallet_Prusa.3mf",
+      "assembly_count": 1,
+      "color_volumes": {
+        "Heart_Pink": {
+          "bounds_mm": [
+            [
+              -16.999346,
+              0.0016432747,
+              0.0
+            ],
+            [
+              16.999346,
+              27.759209,
+              19.846988
+            ]
+          ],
+          "extruder": 1,
+          "triangles": 31878
+        },
+        "Handle_Wood": {
+          "bounds_mm": [
+            [
+              -4.7997596,
+              26.016567,
+              5.0501881
+            ],
+            [
+              4.7997596,
+              150.0,
+              14.649812
+            ]
+          ],
+          "extruder": 2,
+          "triangles": 5916
+        },
+        "Smile_White": {
+          "bounds_mm": [
+            [
+              -6.4936777,
+              12.601403,
+              17.997944
+            ],
+            [
+              6.4936777,
+              19.704984,
+              19.96346
+            ]
+          ],
+          "extruder": 3,
+          "triangles": 1056
+        }
+      },
+      "palette": [
+        "#F34F70",
+        "#D5A067",
+        "#FFF9ED"
+      ],
+      "palette_readback_matches": true,
+      "max_world_bounds_error_mm": 2.799999997193936e-06,
+      "lib3mf_strict_warnings": [],
+      "prusa_exit_code": 0
+    }
+  ],
+  "standard_files": [
+    {
+      "file": "Bottom_Cap_Color.3mf",
+      "assembly_count": 1,
+      "all_manifold": true,
+      "lib3mf_strict_warnings": [],
+      "prusa_exit_code": 0,
+      "note": "One mesh per assembled object retains facial height. Prusa native companion carries editable color volumes and palette."
+    },
+    {
+      "file": "Capoo_Body_Color.3mf",
+      "assembly_count": 1,
+      "all_manifold": true,
+      "lib3mf_strict_warnings": [],
+      "prusa_exit_code": 0,
+      "note": "One mesh per assembled object retains facial height. Prusa native companion carries editable color volumes and palette."
+    },
+    {
+      "file": "Capoo_Muyu_Color.3mf",
+      "assembly_count": 3,
+      "all_manifold": true,
+      "lib3mf_strict_warnings": [],
+      "prusa_exit_code": 0,
+      "note": "One mesh per assembled object retains facial height. Prusa native companion carries editable color volumes and palette."
+    },
+    {
+      "file": "Heart_Mallet_Color.3mf",
+      "assembly_count": 1,
+      "all_manifold": true,
+      "lib3mf_strict_warnings": [],
+      "prusa_exit_code": 0,
+      "note": "One mesh per assembled object retains facial height. Prusa native companion carries editable color volumes and palette."
+    }
+  ]
+}

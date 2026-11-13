@@ -1,0 +1,460 @@
+{
+  "revision": "v5_raised_blood_bilateral_body",
+  "units": "mm",
+  "reference_images": [
+    "scimgn2QXCx.webp",
+    "20261110product00448..jpg"
+  ],
+  "design": {
+    "blood_shift_up_mm": 3.0,
+    "blood_centres_xz_mm": [
+      [
+        9.6,
+        50.5
+      ],
+      [
+        12.0,
+        41.4
+      ]
+    ],
+    "bilateral_plane": "x=0; one simplified half mirrored before asymmetric blood inlay",
+    "body_nominal_wall_mm": 4.0,
+    "floor_mm": 4.0,
+    "front_slot_core_height_mm": 4.6,
+    "front_slot_outer_height_mm_approx": 6.2,
+    "slot_end_core_height_mm": 16.0,
+    "circular_bore_geometry": {
+      "construction": "horizontal radial circular cylinders through the shell sides",
+      "centre_height_mm": 20.5,
+      "bore_diameter_mm": 16.0,
+      "outward_axes": [
+        [
+          -0.8660254037844386,
+          -0.5000000000000001,
+          0
+        ],
+        [
+          0.8660254037844386,
+          -0.5000000000000001,
+          0
+        ]
+      ],
+      "axis_angle_from_front_degrees": 60.0,
+      "reference_section_radial_q_mm": 48.0,
+      "reference_circle_centres_mm": [
+        [
+          -41.569219381653056,
+          -24.000000000000007,
+          20.5
+        ],
+        [
+          41.569219381653056,
+          -24.000000000000007,
+          20.5
+        ]
+      ],
+      "throat_height_mm": 4.6,
+      "junction_blend_parameter_mm": 1.0,
+      "upper_lower_symmetry": "cut_sdf(x,y,20.5+dz) equals cut_sdf(x,y,20.5-dz)",
+      "left_right_symmetry": "mirrored bore axes and symmetric zero-level cut boundary",
+      "view_note": "true circular normal section; oblique views naturally appear elliptical"
+    },
+    "rounded_envelope_grid_mm": 0.3,
+    "slot_lip_nominal_radius_parameter_mm": 0.8,
+    "eye_radii_mm": [
+      5.1,
+      8.1
+    ],
+    "eye_top_inward_tilt_degrees": 26,
+    "eye_relief_mm": 0.2,
+    "cleanout_diameter_mm": 50,
+    "cap_radial_clearance_mm": 0.25,
+    "inlay_embed_mm": 1.2,
+    "facial_relief_mm": 0.45,
+    "heart_face_relief_mm": 0.3,
+    "heart_width_mm": 34,
+    "heart_length_mm": 27.76,
+    "heart_thickness_mm_approx": 20
+  },
+  "meshes": [
+    {
+      "name": "Capoo_Body",
+      "triangles": 83026,
+      "vertices": 41513,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 124520.08947652955,
+      "bounds_mm": [
+        [
+          -49.98792122310698,
+          -45.99993173325603,
+          0.0
+        ],
+        [
+          49.98792122310698,
+          45.99952227689063,
+          94.94010616631361
+        ]
+      ],
+      "size_mm": [
+        99.97584244621396,
+        91.99945401014665,
+        94.94010616631361
+      ],
+      "components": 1
+    },
+    {
+      "name": "Body_Blue",
+      "triangles": 84118,
+      "vertices": 42065,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 123968.03967827198,
+      "bounds_mm": [
+        [
+          -49.98792122310698,
+          -45.99993173325603,
+          0.0
+        ],
+        [
+          49.98792122310698,
+          45.99952227689063,
+          94.94010616631361
+        ]
+      ],
+      "size_mm": [
+        99.97584244621396,
+        91.99945401014665,
+        94.94010616631361
+      ],
+      "components": 4
+    },
+    {
+      "name": "Eyes_Mouth_Black",
+      "triangles": 5812,
+      "vertices": 2912,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 463.8426618744482,
+      "bounds_mm": [
+        [
+          -31.798229686437207,
+          -45.021078362397326,
+          45.88426518399794
+        ],
+        [
+          31.798229686437207,
+          -30.685127876715086,
+          61.11573481600205
+        ]
+      ],
+      "size_mm": [
+        63.59645937287441,
+        14.33595048568224,
+        15.231469632004114
+      ],
+      "components": 3
+    },
+    {
+      "name": "Tongue_Drop_Pink",
+      "triangles": 2856,
+      "vertices": 1432,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 88.21075338258008,
+      "bounds_mm": [
+        [
+          6.199999999999999,
+          -45.381044326534315,
+          38.9
+        ],
+        [
+          13.8,
+          -40.08607557913884,
+          55.3
+        ]
+      ],
+      "size_mm": [
+        7.600000000000001,
+        5.2949687473954725,
+        16.4
+      ],
+      "components": 2
+    },
+    {
+      "name": "Heart_Mallet",
+      "triangles": 29434,
+      "vertices": 14719,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 18760.08468340617,
+      "bounds_mm": [
+        [
+          -16.999345661033544,
+          0.0016432747446391005,
+          0.0
+        ],
+        [
+          16.999345661033544,
+          150.0,
+          19.963460099065
+        ]
+      ],
+      "size_mm": [
+        33.99869132206709,
+        149.99835672525535,
+        19.963460099065
+      ],
+      "components": 1
+    },
+    {
+      "name": "Heart_Pink",
+      "triangles": 31878,
+      "vertices": 15941,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 9972.502877831415,
+      "bounds_mm": [
+        [
+          -16.999345661033544,
+          0.0016432747446391005,
+          0.0
+        ],
+        [
+          16.999345661033544,
+          27.75920901640392,
+          19.846988186962044
+        ]
+      ],
+      "size_mm": [
+        33.99869132206709,
+        27.757565741659278,
+        19.846988186962044
+      ],
+      "components": 1
+    },
+    {
+      "name": "Handle_Wood",
+      "triangles": 5916,
+      "vertices": 2960,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 8763.535254431712,
+      "bounds_mm": [
+        [
+          -4.79975963453579,
+          26.01656749006882,
+          5.050188138957361
+        ],
+        [
+          4.79975963453579,
+          150.0,
+          14.649811726895928
+        ]
+      ],
+      "size_mm": [
+        9.59951926907158,
+        123.98343250993118,
+        9.599623587938567
+      ],
+      "components": 1
+    },
+    {
+      "name": "Smile_White",
+      "triangles": 1056,
+      "vertices": 532,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 25.71772809909606,
+      "bounds_mm": [
+        [
+          -6.493677714308135,
+          12.601402606405061,
+          17.997944098362005
+        ],
+        [
+          6.493677714308135,
+          19.704983600508683,
+          19.963460099065
+        ]
+      ],
+      "size_mm": [
+        12.98735542861627,
+        7.103580994103622,
+        1.9655160007029941
+      ],
+      "components": 2
+    },
+    {
+      "name": "Bottom_Cap",
+      "triangles": 1532,
+      "vertices": 768,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 6143.633963875785,
+      "bounds_mm": [
+        [
+          -27.75,
+          -27.75,
+          0.0
+        ],
+        [
+          27.75,
+          27.75,
+          6.0
+        ]
+      ],
+      "size_mm": [
+        55.5,
+        55.5,
+        6.0
+      ],
+      "components": 1
+    },
+    {
+      "name": "Cap_Blue",
+      "triangles": 1532,
+      "vertices": 768,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 6143.6339638757845,
+      "bounds_mm": [
+        [
+          -27.75,
+          -27.75,
+          0.0
+        ],
+        [
+          27.75,
+          27.75,
+          6.0
+        ]
+      ],
+      "size_mm": [
+        55.5,
+        55.5,
+        6.0
+      ],
+      "components": 1
+    }
+  ],
+  "color_part_overlaps": [
+    {
+      "assembly": "Capoo_Body",
+      "parts": [
+        "Body_Blue",
+        "Eyes_Mouth_Black"
+      ],
+      "overlap_mm3": -7.61437557428822e-15
+    },
+    {
+      "assembly": "Capoo_Body",
+      "parts": [
+        "Body_Blue",
+        "Tongue_Drop_Pink"
+      ],
+      "overlap_mm3": -1.0571067531731418e-15
+    },
+    {
+      "assembly": "Capoo_Body",
+      "parts": [
+        "Eyes_Mouth_Black",
+        "Tongue_Drop_Pink"
+      ],
+      "overlap_mm3": 1.0521097881799335e-15
+    },
+    {
+      "assembly": "Heart_Mallet",
+      "parts": [
+        "Heart_Pink",
+        "Handle_Wood"
+      ],
+      "overlap_mm3": 1.1074447565581624e-16
+    },
+    {
+      "assembly": "Heart_Mallet",
+      "parts": [
+        "Heart_Pink",
+        "Smile_White"
+      ],
+      "overlap_mm3": -1.0442083075059208e-15
+    },
+    {
+      "assembly": "Heart_Mallet",
+      "parts": [
+        "Handle_Wood",
+        "Smile_White"
+      ],
+      "overlap_mm3": 0.0
+    }
+  ],
+  "three_mf": {
+    "path": "C:\\Users\\agent\\Project\\\u5496\u6ce2\\output\\Capoo_Muyu_Color.3mf",
+    "mesh_parts": [
+      {
+        "name": "Capoo_Body",
+        "vertices": 46409,
+        "triangles": 92786,
+        "volume_mm3": 124520.09296897461,
+        "bounds_mm": [
+          [
+            -49.987921,
+            -45.999932,
+            0.0
+          ],
+          [
+            49.987921,
+            45.999522,
+            94.940106
+          ]
+        ],
+        "watertight": true,
+        "connected_components": 9
+      },
+      {
+        "name": "Heart_Mallet",
+        "vertices": 19433,
+        "triangles": 38850,
+        "volume_mm3": 18761.755839839374,
+        "bounds_mm": [
+          [
+            -16.999346,
+            0.0016432747,
+            0.0
+          ],
+          [
+            16.999346,
+            150.0,
+            19.96346
+          ]
+        ],
+        "watertight": true,
+        "connected_components": 4
+      },
+      {
+        "name": "Bottom_Cap",
+        "vertices": 768,
+        "triangles": 1532,
+        "volume_mm3": 6143.633925787585,
+        "bounds_mm": [
+          [
+            -27.75,
+            -27.75,
+            0.0
+          ],
+          [
+            27.75,
+            27.75,
+            6.0
+          ]
+        ],
+        "watertight": true,
+        "connected_components": 1
+      }
+    ],
+    "assembly_count": 3,
+    "lib3mf_strict": true,
+    "warnings": []
+  },
+  "three_mf_validation_file": "Capoo_Muyu_Color.3mf"
+}

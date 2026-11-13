@@ -1,0 +1,653 @@
+{
+  "basis": "Read-back of STL triangles and XML geometry from the delivered 3MF; no physical printing or slicer simulation performed.",
+  "stl": {
+    "color_parts\\Body_Blue.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "volume_mm3": 123968.03946243324,
+      "vertices": 41734,
+      "triangles": 83468,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 5.950536312104915e-06,
+      "bounds_mm": [
+        [
+          -49.98792266845703,
+          -45.99993133544922,
+          0.0
+        ],
+        [
+          49.98792266845703,
+          45.9995231628418,
+          94.94010925292969
+        ]
+      ]
+    },
+    "color_parts\\Cap_Blue.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "volume_mm3": 6143.63396212339,
+      "vertices": 768,
+      "triangles": 1532,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 0.02698131603381171,
+      "bounds_mm": [
+        [
+          -27.75,
+          -27.75,
+          0.0
+        ],
+        [
+          27.75,
+          27.75,
+          6.0
+        ]
+      ]
+    },
+    "color_parts\\Eyes_Mouth_Black.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 3,
+      "volume_mm3": 463.8390886407935,
+      "vertices": 2601,
+      "triangles": 5190,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 0.000144790198349944,
+      "bounds_mm": [
+        [
+          -31.798229217529297,
+          -45.021080017089844,
+          45.8842658996582
+        ],
+        [
+          31.798229217529297,
+          -30.68512725830078,
+          61.1157341003418
+        ]
+      ]
+    },
+    "color_parts\\Handle_Wood.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "volume_mm3": 8763.478186481496,
+      "vertices": 2832,
+      "triangles": 5660,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 9.532245937720997e-05,
+      "bounds_mm": [
+        [
+          -4.799759864807129,
+          26.01656723022461,
+          5.050188064575195
+        ],
+        [
+          4.799759864807129,
+          150.0,
+          14.649811744689941
+        ]
+      ]
+    },
+    "color_parts\\Heart_Pink.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "volume_mm3": 9972.502293594664,
+      "vertices": 15795,
+      "triangles": 31586,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 9.074801107575337e-06,
+      "bounds_mm": [
+        [
+          -16.999345779418945,
+          0.001643274794332683,
+          0.0
+        ],
+        [
+          16.999345779418945,
+          27.75920867919922,
+          19.846988677978516
+        ]
+      ]
+    },
+    "color_parts\\Smile_White.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 2,
+      "volume_mm3": 25.71756837250362,
+      "vertices": 528,
+      "triangles": 1048,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 0.0005131204551679179,
+      "bounds_mm": [
+        [
+          -6.493677616119385,
+          12.601402282714844,
+          17.997943878173828
+        ],
+        [
+          6.493677616119385,
+          19.70498275756836,
+          19.96346092224121
+        ]
+      ]
+    },
+    "color_parts\\Tongue_Drop_Pink.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 2,
+      "volume_mm3": 88.2107356441622,
+      "vertices": 1361,
+      "triangles": 2714,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 3.4021571915741394e-05,
+      "bounds_mm": [
+        [
+          6.199999809265137,
+          -45.38104248046875,
+          38.900001525878906
+        ],
+        [
+          13.800000190734863,
+          -40.08607482910156,
+          55.29999923706055
+        ]
+      ]
+    },
+    "STL\\Bottom_Cap.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "volume_mm3": 6143.63396212339,
+      "vertices": 768,
+      "triangles": 1532,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 0.02698131603381171,
+      "bounds_mm": [
+        [
+          -27.75,
+          -27.75,
+          0.0
+        ],
+        [
+          27.75,
+          27.75,
+          6.0
+        ]
+      ]
+    },
+    "STL\\Capoo_Body.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "volume_mm3": 124520.08943394844,
+      "vertices": 41513,
+      "triangles": 83026,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 1.902701547974743e-05,
+      "bounds_mm": [
+        [
+          -49.98792266845703,
+          -45.99993133544922,
+          0.0
+        ],
+        [
+          49.98792266845703,
+          45.9995231628418,
+          94.94010925292969
+        ]
+      ]
+    },
+    "STL\\Heart_Mallet.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "volume_mm3": 18760.084833725676,
+      "vertices": 14719,
+      "triangles": 29434,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 0.0005670807709160792,
+      "bounds_mm": [
+        [
+          -16.999345779418945,
+          0.001643274794332683,
+          0.0
+        ],
+        [
+          16.999345779418945,
+          150.0,
+          19.96346092224121
+        ]
+      ]
+    }
+  },
+  "lib3mf": {
+    "strict_read_success": true,
+    "warning_count": 0
+  },
+  "three_mf_file": "Capoo_Muyu_Prusa.3mf",
+  "three_mf_parts": {
+    "Body_Blue": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 4,
+      "volume_mm3": 123968.03955131742,
+      "vertices": 42065,
+      "triangles": 84118,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 1.0437839659304248e-08,
+      "bounds_mm": [
+        [
+          5.012079,
+          6.000068,
+          0.0
+        ],
+        [
+          104.987921,
+          97.999522,
+          94.940106
+        ]
+      ],
+      "manifold_status": "Error.NoError"
+    },
+    "Eyes_Mouth_Black": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 3,
+      "volume_mm3": 463.8426627986728,
+      "vertices": 2912,
+      "triangles": 5812,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 1.4603252998978813e-10,
+      "bounds_mm": [
+        [
+          23.20177,
+          6.978922,
+          45.884265
+        ],
+        [
+          86.79823,
+          21.314872,
+          61.115735
+        ]
+      ],
+      "manifold_status": "Error.NoError"
+    },
+    "Tongue_Drop_Pink": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 2,
+      "volume_mm3": 88.2107548751434,
+      "vertices": 1432,
+      "triangles": 2856,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 7.059611108258977e-08,
+      "bounds_mm": [
+        [
+          61.2,
+          6.618956,
+          38.9
+        ],
+        [
+          68.8,
+          11.913924,
+          55.3
+        ]
+      ],
+      "manifold_status": "Error.NoError"
+    },
+    "Heart_Pink": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "volume_mm3": 9972.502830845575,
+      "vertices": 15941,
+      "triangles": 31878,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 6.692110480010151e-08,
+      "bounds_mm": [
+        [
+          115.000654,
+          5.00164327,
+          0.0
+        ],
+        [
+          148.999346,
+          32.759209,
+          19.846988
+        ]
+      ],
+      "manifold_status": "Error.NoError"
+    },
+    "Handle_Wood": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "volume_mm3": 8763.53522050076,
+      "vertices": 2960,
+      "triangles": 5916,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 2.67517065637039e-07,
+      "bounds_mm": [
+        [
+          127.20024,
+          31.016567,
+          5.0501881
+        ],
+        [
+          136.79976,
+          155.0,
+          14.649812
+        ]
+      ],
+      "manifold_status": "Error.NoError"
+    },
+    "Smile_White": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 2,
+      "volume_mm3": 25.71772456284566,
+      "vertices": 532,
+      "triangles": 1056,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 0.0005131014637518113,
+      "bounds_mm": [
+        [
+          125.506322,
+          17.601403,
+          17.997944
+        ],
+        [
+          138.493678,
+          24.704984,
+          19.96346
+        ]
+      ],
+      "manifold_status": "Error.NoError"
+    },
+    "Cap_Blue": {
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "volume_mm3": 6143.633932392983,
+      "vertices": 768,
+      "triangles": 1532,
+      "non_two_manifold_edges": 0,
+      "triangles_area_below_1e_10_mm2": 0,
+      "min_triangle_area_mm2": 0.026982656091497192,
+      "bounds_mm": [
+        [
+          30.25,
+          108.25,
+          0.0
+        ],
+        [
+          85.75,
+          163.75,
+          6.0
+        ]
+      ],
+      "manifold_status": "Error.NoError"
+    }
+  },
+  "print_plate": [
+    {
+      "name": "Capoo_Body",
+      "bounds_mm": [
+        [
+          5.012079,
+          6.000068,
+          0.0
+        ],
+        [
+          104.987921,
+          97.999522,
+          94.940106
+        ]
+      ],
+      "starts_on_bed": true,
+      "positive_xy": true
+    },
+    {
+      "name": "Heart_Mallet",
+      "bounds_mm": [
+        [
+          115.000654,
+          5.00164327,
+          0.0
+        ],
+        [
+          148.999346,
+          155.0,
+          19.96346
+        ]
+      ],
+      "starts_on_bed": true,
+      "positive_xy": true
+    },
+    {
+      "name": "Bottom_Cap",
+      "bounds_mm": [
+        [
+          30.25,
+          108.25,
+          0.0
+        ],
+        [
+          85.75,
+          163.75,
+          6.0
+        ]
+      ],
+      "starts_on_bed": true,
+      "positive_xy": true
+    }
+  ],
+  "assemblies": {
+    "Capoo_Body": {
+      "sum_part_volume_mm3": 124520.09296899123,
+      "union_volume_mm3": 124519.52541175968,
+      "union_components": 24,
+      "union_status": "Error.NoError",
+      "union_component_volumes_mm3": [
+        124519.5254118971,
+        -1.2290143902582429e-08,
+        -2.1604426136967447e-08,
+        -2.3471272703190493e-09,
+        -8.038551213562783e-09,
+        -1.6649477033170434e-08,
+        -2.2160795420944623e-09,
+        -1.8503493737220822e-09,
+        -1.2329942900013435e-09,
+        -6.433397703453636e-09,
+        -9.709228698806527e-10,
+        -3.50498001797225e-13,
+        -1.4806438741743477e-08,
+        3.950190730073189e-09,
+        -1.1111075393088754e-09,
+        -1.1893965812248553e-09,
+        -9.428860581195408e-09,
+        -1.8393248257808636e-08,
+        -1.49331103038719e-09,
+        -3.5318584862276126e-09,
+        -1.6897030441498373e-09,
+        -1.943434968509905e-09,
+        -1.1773992891761509e-08,
+        -2.3746791200096595e-09
+      ],
+      "stl_volume_mm3": 124520.08943394844,
+      "stl_relative_volume_difference": 4.529588326760201e-06,
+      "pairwise_intersections": [
+        {
+          "parts": [
+            "Body_Blue",
+            "Eyes_Mouth_Black"
+          ],
+          "volume_mm3": 1.8002109300548365e-06,
+          "status": "Error.NoError"
+        },
+        {
+          "parts": [
+            "Body_Blue",
+            "Tongue_Drop_Pink"
+          ],
+          "volume_mm3": 2.0449794506096779e-07,
+          "status": "Error.NoError"
+        },
+        {
+          "parts": [
+            "Eyes_Mouth_Black",
+            "Tongue_Drop_Pink"
+          ],
+          "volume_mm3": 1.0324670742658813e-07,
+          "status": "Error.NoError"
+        }
+      ]
+    },
+    "Heart_Mallet": {
+      "sum_part_volume_mm3": 18761.75577590918,
+      "union_volume_mm3": 18760.008475200313,
+      "union_components": 4,
+      "union_status": "Error.NoError",
+      "union_component_volumes_mm3": [
+        18760.008470812412,
+        2.205756911420609e-06,
+        2.2057569113763734e-06,
+        -2.3611786303945337e-08
+      ],
+      "stl_volume_mm3": 18760.084833725676,
+      "stl_relative_volume_difference": 4.070282029111824e-06,
+      "pairwise_intersections": [
+        {
+          "parts": [
+            "Heart_Pink",
+            "Handle_Wood"
+          ],
+          "volume_mm3": 4.242305321914221e-07,
+          "status": "Error.NoError"
+        },
+        {
+          "parts": [
+            "Heart_Pink",
+            "Smile_White"
+          ],
+          "volume_mm3": 1.2678441034690057e-06,
+          "status": "Error.NoError"
+        },
+        {
+          "parts": [
+            "Handle_Wood",
+            "Smile_White"
+          ],
+          "volume_mm3": 0.0,
+          "status": "Error.NoError"
+        }
+      ]
+    },
+    "Bottom_Cap": {
+      "sum_part_volume_mm3": 6143.633932392983,
+      "union_volume_mm3": 6143.633932392984,
+      "union_components": 1,
+      "union_status": "Error.NoError",
+      "union_component_volumes_mm3": [
+        6143.633932392984
+      ],
+      "stl_volume_mm3": 6143.63396212339,
+      "stl_relative_volume_difference": 4.8392215812835454e-09,
+      "pairwise_intersections": []
+    }
+  },
+  "cap_fit": {
+    "assembled_body_cap_overlap_mm3": 0.0,
+    "cross_sections": {
+      "1.0": {
+        "body_inner_radius_mm": 28.0,
+        "cap_outer_radius_mm": 27.75,
+        "radial_clearance_mm": 0.25
+      },
+      "3.0": {
+        "body_inner_radius_mm": 24.99810898324676,
+        "cap_outer_radius_mm": 24.75,
+        "radial_clearance_mm": 0.2481089832467589
+      }
+    }
+  },
+  "opening_rays": {
+    "cavity_to_front_slot": [],
+    "cavity_to_bottom_cleanout": []
+  },
+  "axis_wall_samples": [
+    {
+      "z": 12,
+      "direction": "x",
+      "thickness_mm": 4.768664121197382
+    },
+    {
+      "z": 12,
+      "direction": "back_y",
+      "thickness_mm": 4.661176561769814
+    },
+    {
+      "z": 34,
+      "direction": "x",
+      "thickness_mm": 3.9844384933363983
+    },
+    {
+      "z": 34,
+      "direction": "back_y",
+      "thickness_mm": 3.999143593627238
+    },
+    {
+      "z": 55,
+      "direction": "x",
+      "thickness_mm": 7.054397050434261
+    },
+    {
+      "z": 55,
+      "direction": "back_y",
+      "thickness_mm": 4.394426767635267
+    },
+    {
+      "z": 68,
+      "direction": "x",
+      "thickness_mm": 16.149061940804273
+    },
+    {
+      "z": 68,
+      "direction": "back_y",
+      "thickness_mm": 5.600130983462623
+    },
+    {
+      "direction": "top_z",
+      "thickness_mm": 4.000774592989174
+    }
+  ],
+  "manufacturing_review": [
+    "Body, mallet and cap are each a single connected solid; separately named facial/color islands are intentional and unite with their parent assembly.",
+    "Body and cap have flat bed contact. The mallet touches z=0 only at the small flattened bottom of its puffed heart head; its round shaft is suspended above the bed and requires supports. All three build items have nonnegative plate coordinates.",
+    "The internal domed ceiling and front slot roof require supports. The 50 mm bottom access reaches the same cavity as the front slot and allows access to support material.",
+    "Support extraction feasibility depends on the actual support pattern and material; it has not been confirmed by physical printing. Generic slicer checks are reported separately.",
+    "Cap is a clearance/slip fit (0.25 mm radial), not a locking or press-fit mechanism; retention may need a little adhesive or tape.",
+    "Mallet has an approximately 9.6 mm diameter round shaft with its axis at z=9.85 mm. Use automatic supports under the shaft and puffed heart, with the supplied orientation. Light tapping is intended; impact life and sound are untested."
+  ],
+  "passed_primary_geometry": true,
+  "passed_color_stls": true,
+  "max_3mf_color_overlap_mm3": 1.8002109300548365e-06
+}

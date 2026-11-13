@@ -1,0 +1,16 @@
+/.tools/
+/build/
+/tools/
+/revisions/
+**/__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+/output/Capoo_Muyu_Print_Package*.zip
+!/output/Capoo_Muyu_Print_Package_v5.zip
+/output/preview_v[1-4].png
+/output/preview_v[1-4].json
+/output/body_detail_v[1-4].png
+/output/body_detail_v[1-4].json

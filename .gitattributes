@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.stl binary
+*.3mf binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.webp binary
+# Keep validated deliverables byte-for-byte identical to SHA256SUMS.txt.
+output/** -text

@@ -1,0 +1,31 @@
+{
+  "revision": "v5",
+  "geometry_modified_by_render": false,
+  "camera_note": "Photo and before-after comparisons inherit the fixed v4 camera; no new v5 landmark fit or residual claim.",
+  "images": {
+    "preview.png": "5004d8c1cb17dc5b8f4f21b7019de4638c6c03eb3e11c08a2903f7a8ee9e5b42",
+    "preview_v5.png": "5004d8c1cb17dc5b8f4f21b7019de4638c6c03eb3e11c08a2903f7a8ee9e5b42",
+    "body_detail_v5.png": "0e157ba2230950929750eb4fcf556b4a2b0f8682d16d392a3719b1d401c2f18b",
+    "blood_position_v5.png": "e9c3fef8e26aa7024cec0e22fdc44fd87a4a44d93724e9851a62b0ffe5b30714",
+    "reference_comparison.png": "ffa4f8cae0ae1d42c3890aa22bbcbc2b446f741177fef6752c80348d77a1863e",
+    "opening_comparison_v4.png": "fbdb09d0f35d34d4f783a351ff68c122c2b0a2ea087e3eb0534946ee5b4ca1f4",
+    "heart_comparison.png": "39cb1655b19b05f688c4bf8d69bf7e593d4c986e5b8c3eac8109d70b9b3b6bae",
+    "views.png": "5e49fc7ae032d17491b55978f878680980a4d80b0764bb5ebcffac8197618a92",
+    "cutaway.png": "cdb51a09ccc856a8a0054aa8e4014fd46ab602029bbf06e64985775ffe7e3771"
+  },
+  "current_mesh_sources": {
+    "build/parts/Body_Blue.ply": "76032339c7691a23c510b7285a4408c2ffe5ce0f3ada551b8a4f510e8a3886c0",
+    "build/parts/Eyes_Mouth_Black.ply": "9405e78d833c2c6f6a9286a8150849b66b88d9b900290c1c0d343b7b5da6d0c3",
+    "build/parts/Tongue_Drop_Pink.ply": "defe4f64a0c519d0505dd61bd06d524012f4863c59cb23fc58703e12a24351bd",
+    "build/parts/Heart_Pink.ply": "9c1e6ea6c4aa2e84193fa8904a1bd23ed217e3994580216e9e1a5bf0b547b5b4",
+    "build/parts/Handle_Wood.ply": "b1f1a8d3f17d692bcd96fbff9811703b9f2add2a1f541154af572ecd9570ae31",
+    "build/parts/Smile_White.ply": "fef0752936e3ce5a22d347e9513e1ff0341433032a09683b6c71b52dedf92f1c",
+    "build/parts/Cap_Blue.ply": "ab9a6163ff598a5119b5ccb96a4d7caf76105ad9b547779b625630feb0438875"
+  },
+  "render_reports": [
+    "output\\preview_v5.json",
+    "output\\body_detail_v5.json",
+    "build\\cycles_v5_matched_a.json",
+    "build\\cycles_v5_matched_b.json"
+  ]
+}

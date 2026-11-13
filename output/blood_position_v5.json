@@ -1,0 +1,451 @@
+{
+  "method": "Unmodified actual mesh renders before/after; same inherited v4 camera and crop coordinates",
+  "blood_shift_z_mm": 3.0,
+  "reference_view": "b",
+  "reference_roi_pixels": [
+    275,
+    450,
+    545,
+    670
+  ],
+  "camera": {
+    "yaw_degrees": 11.689195646244828,
+    "elevation_degrees": 10.214329431775274,
+    "projection": "orthographic",
+    "roll_degrees": 5.751863718032647,
+    "fitted_projection": {
+      "parameters": {
+        "yaw": 11.689195646244828,
+        "elevation": 10.214329431775274,
+        "roll": 5.751863718032647,
+        "inverse_distance_per_mm": 0.0,
+        "pixels_per_mm_at_target": 8.875044373162092,
+        "translation_x": 471.1288125021659,
+        "translation_y": 473.62755082271883
+      },
+      "target_mm": [
+        0.0,
+        0.0,
+        47.5
+      ],
+      "distance_mm": null,
+      "weighted_cost": 59.35102747825655,
+      "face_rmse_pixels": 16.713747428860216,
+      "landmarks": [
+        {
+          "name": "eye_left",
+          "reference": [
+            182.058899,
+            438.284841
+          ],
+          "predicted": [
+            181.28458825484876,
+            440.0945881288055
+          ],
+          "error_pixels": 1.968436384615113
+        },
+        {
+          "name": "eye_right",
+          "reference": [
+            642.06592,
+            510.008842
+          ],
+          "predicted": [
+            629.2787311954205,
+            501.88456664835417
+          ],
+          "error_pixels": 15.14978704514765
+        },
+        {
+          "name": "mouth_left",
+          "reference": [
+            306,
+            490
+          ],
+          "predicted": [
+            321.22007537152444,
+            474.0527199413651
+          ],
+          "error_pixels": 22.044646415477352
+        },
+        {
+          "name": "mouth_middle",
+          "reference": [
+            379,
+            503
+          ],
+          "predicted": [
+            390.3112483434111,
+            491.9182541330668
+          ],
+          "error_pixels": 15.83506964132495
+        },
+        {
+          "name": "mouth_right",
+          "reference": [
+            454,
+            517
+          ],
+          "predicted": [
+            468.44144910463234,
+            505.4323238487975
+          ],
+          "error_pixels": 18.50315064470872
+        },
+        {
+          "name": "drop",
+          "reference": [
+            480.458425,
+            609.221486
+          ],
+          "predicted": [
+            478.605602441802,
+            628.2001563443315
+          ],
+          "error_pixels": 19.068898223834918
+        }
+      ],
+      "bbox_predicted": [
+        14.692034333094455,
+        24.11987670853688,
+        904.3328501184557,
+        946.4606731974418
+      ],
+      "ear_tops_predicted": {
+        "left": [
+          260.6626338951023,
+          24.11987670853688
+        ],
+        "right": [
+          743.2859829045208,
+          90.64605825099477
+        ]
+      }
+    },
+    "reference_view": "b",
+    "fit_supersampling": 1.5,
+    "pixel_mapping_validation": [
+      {
+        "name": "eye_left",
+        "camera_pixels": [
+          181.2937542796135,
+          440.09623289108276
+        ],
+        "analytic_error_pixels": 0.009312424653999559
+      },
+      {
+        "name": "eye_right",
+        "camera_pixels": [
+          629.2730349302292,
+          501.8841829895973
+        ],
+        "analytic_error_pixels": 0.005709170795441959
+      },
+      {
+        "name": "mouth_left",
+        "camera_pixels": [
+          321.2245896458626,
+          474.05325412750244
+        ],
+        "analytic_error_pixels": 0.0045457703009767385
+      },
+      {
+        "name": "mouth_middle",
+        "camera_pixels": [
+          390.31348526477814,
+          491.91817849874496
+        ],
+        "analytic_error_pixels": 0.002238199667821446
+      },
+      {
+        "name": "mouth_right",
+        "camera_pixels": [
+          468.44110786914825,
+          505.43180376291275
+        ],
+        "analytic_error_pixels": 0.0006220377666505058
+      },
+      {
+        "name": "drop",
+        "camera_pixels": [
+          478.60491275787354,
+          628.1955555081367
+        ],
+        "analytic_error_pixels": 0.00465224221339694
+      }
+    ]
+  },
+  "before": [
+    {
+      "name": "Body_Blue",
+      "file": "build\\v4_before_blood\\parts\\Body_Blue.ply",
+      "sha256": "5639576e990baa294d3acc2a740f3292bc0773830dfde2a410628ac1c67deade",
+      "vertices": 46054,
+      "triangles": 92108,
+      "rigid_preview_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Eyes_Mouth_Black",
+      "file": "build\\v4_before_blood\\parts\\Eyes_Mouth_Black.ply",
+      "sha256": "236dfa2ef2e429e05189e552e8252ea1af5819f1d1fa5a5930a060860e16b96c",
+      "vertices": 2622,
+      "triangles": 5232,
+      "rigid_preview_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Tongue_Drop_Pink",
+      "file": "build\\v4_before_blood\\parts\\Tongue_Drop_Pink.ply",
+      "sha256": "b458eaf289ebf07027ba78c831ff733cd529e425ca99468b424c8f1cc44065ee",
+      "vertices": 1196,
+      "triangles": 2380,
+      "rigid_preview_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Cap_Blue",
+      "file": "build\\v4_before_blood\\parts\\Cap_Blue.ply",
+      "sha256": "0e586fe580f281017b91480dd09667ea53f6918bd4a8bfdba23c578ca81e6c61",
+      "vertices": 768,
+      "triangles": 1532,
+      "rigid_preview_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "after": [
+    {
+      "name": "Body_Blue",
+      "file": "build\\parts\\Body_Blue.ply",
+      "sha256": "76032339c7691a23c510b7285a4408c2ffe5ce0f3ada551b8a4f510e8a3886c0",
+      "vertices": 42065,
+      "triangles": 84118,
+      "rigid_preview_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Eyes_Mouth_Black",
+      "file": "build\\parts\\Eyes_Mouth_Black.ply",
+      "sha256": "9405e78d833c2c6f6a9286a8150849b66b88d9b900290c1c0d343b7b5da6d0c3",
+      "vertices": 2912,
+      "triangles": 5812,
+      "rigid_preview_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Tongue_Drop_Pink",
+      "file": "build\\parts\\Tongue_Drop_Pink.ply",
+      "sha256": "defe4f64a0c519d0505dd61bd06d524012f4863c59cb23fc58703e12a24351bd",
+      "vertices": 1432,
+      "triangles": 2856,
+      "rigid_preview_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Cap_Blue",
+      "file": "build\\parts\\Cap_Blue.ply",
+      "sha256": "ab9a6163ff598a5119b5ccb96a4d7caf76105ad9b547779b625630feb0438875",
+      "vertices": 768,
+      "triangles": 1532,
+      "rigid_preview_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "inputs": {
+    "build\\visual_review\\reference_b.png": "47763880b0b7dfe4673ca159b0ee58440058e32a2be23f0b4d8e4ee34a83f5a3",
+    "build\\cycles_v4_blood_before_b.png": "6bbc72c4953998e04394ba86376adccd04863a7aa28c8fcaa016cb67208fb23a",
+    "build\\cycles_v5_matched_b.png": "a40c2aae49948aaee4e1032e8590bdc93adcbbe61d450bc799795f0141f8ac30"
+  }
+}

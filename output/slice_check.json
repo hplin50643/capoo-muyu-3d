@@ -1,0 +1,128 @@
+{
+  "slicer": "PrusaSlicer 2.9.7 portable",
+  "purpose": "Generic mesh slicing smoke test only; G-code is NOT approved for a physical printer",
+  "settings": {
+    "nozzle_mm": 0.4,
+    "layer_mm": 0.2,
+    "perimeters": 3,
+    "infill": "15%",
+    "bed_mm": [
+      220,
+      220
+    ],
+    "body_supports": "automatic snug, 45 degree threshold",
+    "mallet_supports": "automatic snug, 45 degree threshold; rounded shaft suspended above the bed",
+    "cap_supports": "disabled"
+  },
+  "results": [
+    {
+      "name": "Capoo_Body",
+      "supports_enabled": true,
+      "support_threshold_degrees": 45,
+      "exit_code": 0,
+      "gcode_exists": true,
+      "warnings": [],
+      "bytes": 36136885,
+      "layer_change_markers_including_support": 602,
+      "toolpath_feature_blocks": {
+        "Custom": 2,
+        "Skirt/Brim": 1,
+        "Support material interface": 361,
+        "Support material": 468,
+        "Perimeter": 953,
+        "External perimeter": 1017,
+        "Solid infill": 710,
+        "Internal infill": 964,
+        "Overhang perimeter": 191,
+        "Bridge infill": 19,
+        "Top solid infill": 17
+      },
+      "extrusion_mm_by_feature": {
+        "Skirt/Brim": 9.62,
+        "Support material interface": 1916.49,
+        "Support material": 16149.9,
+        "Perimeter": 13835.0,
+        "External perimeter": 6901.72,
+        "Solid infill": 7098.25,
+        "Internal infill": 5502.4,
+        "Overhang perimeter": 173.35,
+        "Bridge infill": 334.32,
+        "Top solid infill": 170.37
+      },
+      "support_extrusion_fraction": 0.3468,
+      "support_z_range_mm": [
+        0.2,
+        78.4
+      ]
+    },
+    {
+      "name": "Heart_Mallet",
+      "supports_enabled": true,
+      "support_threshold_degrees": 45,
+      "exit_code": 0,
+      "gcode_exists": true,
+      "warnings": [],
+      "bytes": 3350689,
+      "layer_change_markers_including_support": 100,
+      "toolpath_feature_blocks": {
+        "Custom": 2,
+        "Skirt/Brim": 1,
+        "Support material interface": 52,
+        "Support material": 54,
+        "Perimeter": 119,
+        "External perimeter": 123,
+        "Solid infill": 103,
+        "Overhang perimeter": 58,
+        "Bridge infill": 3,
+        "Internal infill": 136,
+        "Top solid infill": 4
+      },
+      "extrusion_mm_by_feature": {
+        "Skirt/Brim": 11.2,
+        "Support material interface": 352.29,
+        "Support material": 729.27,
+        "Perimeter": 1244.89,
+        "External perimeter": 614.13,
+        "Solid infill": 1027.24,
+        "Overhang perimeter": 77.62,
+        "Bridge infill": 10.16,
+        "Internal infill": 858.59,
+        "Top solid infill": 3.65
+      },
+      "support_extrusion_fraction": 0.2194,
+      "support_z_range_mm": [
+        0.2,
+        5.8
+      ]
+    },
+    {
+      "name": "Bottom_Cap",
+      "supports_enabled": false,
+      "support_threshold_degrees": null,
+      "exit_code": 0,
+      "gcode_exists": true,
+      "warnings": [],
+      "bytes": 922940,
+      "layer_change_markers_including_support": 30,
+      "toolpath_feature_blocks": {
+        "Custom": 2,
+        "Skirt/Brim": 1,
+        "Perimeter": 50,
+        "External perimeter": 50,
+        "Solid infill": 9,
+        "Internal infill": 1,
+        "Top solid infill": 1
+      },
+      "extrusion_mm_by_feature": {
+        "Skirt/Brim": 6.32,
+        "Perimeter": 444.6,
+        "External perimeter": 258.89,
+        "Solid infill": 1641.47,
+        "Internal infill": 6.17,
+        "Top solid infill": 184.75
+      },
+      "support_extrusion_fraction": 0.0,
+      "support_z_range_mm": null
+    }
+  ]
+}
