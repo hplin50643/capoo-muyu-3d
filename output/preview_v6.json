@@ -1,0 +1,254 @@
+{
+  "renderer": "Blender 5.3.0 / Cycles CPU",
+  "samples": 56,
+  "geometry_modified": false,
+  "shading": "angle-weighted custom loop normals in edge-connected smooth fans; 30-degree crease",
+  "hero": true,
+  "color_management": {
+    "view_transform": "Standard",
+    "exposure": -0.25,
+    "key_power_w_per_100mm_extent": 1.5,
+    "black_roughness": 0.5,
+    "black_specular_ior_level": 0.12,
+    "shell_roughness": 0.26
+  },
+  "view": {
+    "yaw_degrees": -18,
+    "elevation_degrees": 20,
+    "projection": "orthographic"
+  },
+  "source_parts": [
+    {
+      "name": "Body_Blue",
+      "file": "build\\parts\\Body_Blue.ply",
+      "sha256": "009efc610ee3d6474b78e34551254f045816e4f214f82f0279c43d9c4cb563f0",
+      "vertices": 40217,
+      "triangles": 80422,
+      "rigid_preview_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Eyes_Mouth_Black",
+      "file": "build\\parts\\Eyes_Mouth_Black.ply",
+      "sha256": "9aaeb4995ba1c9718f4d24124757feed636df24d1b58881ee541bb224633d02e",
+      "vertices": 2916,
+      "triangles": 5820,
+      "rigid_preview_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Tongue_Drop_Pink",
+      "file": "build\\parts\\Tongue_Drop_Pink.ply",
+      "sha256": "fc82b3ffa956b867fa9e352aae2a46fcde20690dbab3190ada4f947c7f934bba",
+      "vertices": 1422,
+      "triangles": 2836,
+      "rigid_preview_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Heart_Pink",
+      "file": "build\\parts\\Heart_Pink.ply",
+      "sha256": "9c1e6ea6c4aa2e84193fa8904a1bd23ed217e3994580216e9e1a5bf0b547b5b4",
+      "vertices": 15941,
+      "triangles": 31878,
+      "rigid_preview_transform": [
+        [
+          -0.9758974493306055,
+          -0.21822962308086932,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.21822962308086932,
+          -0.9758974493306055,
+          0.0,
+          146.49896727925264
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Handle_Wood",
+      "file": "build\\parts\\Handle_Wood.ply",
+      "sha256": "b1f1a8d3f17d692bcd96fbff9811703b9f2add2a1f541154af572ecd9570ae31",
+      "vertices": 2960,
+      "triangles": 5916,
+      "rigid_preview_transform": [
+        [
+          -0.9758974493306055,
+          -0.21822962308086932,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.21822962308086932,
+          -0.9758974493306055,
+          0.0,
+          146.49896727925264
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Smile_White",
+      "file": "build\\parts\\Smile_White.ply",
+      "sha256": "fef0752936e3ce5a22d347e9513e1ff0341433032a09683b6c71b52dedf92f1c",
+      "vertices": 532,
+      "triangles": 1056,
+      "rigid_preview_transform": [
+        [
+          -0.9758974493306055,
+          -0.21822962308086932,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.21822962308086932,
+          -0.9758974493306055,
+          0.0,
+          146.49896727925264
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Cap_Blue",
+      "file": "build\\parts\\Cap_Blue.ply",
+      "sha256": "ab9a6163ff598a5119b5ccb96a4d7caf76105ad9b547779b625630feb0438875",
+      "vertices": 768,
+      "triangles": 1532,
+      "rigid_preview_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "output": "output\\preview_v6.png"
+}

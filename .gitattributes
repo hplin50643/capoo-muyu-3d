@@ -6,4 +6,4 @@
 *.jpg binary
 *.webp binary
 # Keep validated deliverables byte-for-byte identical to SHA256SUMS.txt.
-output/** -text
+output/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -5,12 +5,12 @@
       "watertight": true,
       "consistent_winding": true,
       "components": 1,
-      "volume_mm3": 123968.03946243324,
-      "vertices": 41734,
-      "triangles": 83468,
+      "volume_mm3": 125565.39551908606,
+      "vertices": 39881,
+      "triangles": 79762,
       "non_two_manifold_edges": 0,
       "triangles_area_below_1e_10_mm2": 0,
-      "min_triangle_area_mm2": 5.950536312104915e-06,
+      "min_triangle_area_mm2": 6.96225175894811e-06,
       "bounds_mm": [
         [
           -49.98792266845703,
@@ -20,7 +20,7 @@
         [
           49.98792266845703,
           45.9995231628418,
-          94.94010925292969
+          94.99922943115234
         ]
       ]
     },
@@ -51,9 +51,9 @@
       "watertight": true,
       "consistent_winding": true,
       "components": 3,
-      "volume_mm3": 463.8390886407935,
-      "vertices": 2601,
-      "triangles": 5190,
+      "volume_mm3": 463.8392405414649,
+      "vertices": 2585,
+      "triangles": 5158,
       "non_two_manifold_edges": 0,
       "triangles_area_below_1e_10_mm2": 0,
       "min_triangle_area_mm2": 0.000144790198349944,
@@ -143,21 +143,21 @@
       "watertight": true,
       "consistent_winding": true,
       "components": 2,
-      "volume_mm3": 88.2107356441622,
-      "vertices": 1361,
-      "triangles": 2714,
+      "volume_mm3": 88.21071866228692,
+      "vertices": 1349,
+      "triangles": 2690,
       "non_two_manifold_edges": 0,
       "triangles_area_below_1e_10_mm2": 0,
-      "min_triangle_area_mm2": 3.4021571915741394e-05,
+      "min_triangle_area_mm2": 3.4020797586317666e-05,
       "bounds_mm": [
         [
           6.199999809265137,
-          -45.38104248046875,
+          -45.37547302246094,
           38.900001525878906
         ],
         [
           13.800000190734863,
-          -40.08607482910156,
+          -40.08500289916992,
           55.29999923706055
         ]
       ]
@@ -189,9 +189,9 @@
       "watertight": true,
       "consistent_winding": true,
       "components": 1,
-      "volume_mm3": 124520.08943394844,
-      "vertices": 41513,
-      "triangles": 83026,
+      "volume_mm3": 126117.44572695692,
+      "vertices": 39657,
+      "triangles": 79314,
       "non_two_manifold_edges": 0,
       "triangles_area_below_1e_10_mm2": 0,
       "min_triangle_area_mm2": 1.902701547974743e-05,
@@ -204,7 +204,7 @@
         [
           49.98792266845703,
           45.9995231628418,
-          94.94010925292969
+          94.99922943115234
         ]
       ]
     },
@@ -242,9 +242,9 @@
       "watertight": true,
       "consistent_winding": true,
       "components": 4,
-      "volume_mm3": 123968.03955131742,
-      "vertices": 42065,
-      "triangles": 84118,
+      "volume_mm3": 125565.39548223559,
+      "vertices": 40217,
+      "triangles": 80422,
       "non_two_manifold_edges": 0,
       "triangles_area_below_1e_10_mm2": 0,
       "min_triangle_area_mm2": 1.0437839659304248e-08,
@@ -257,7 +257,7 @@
         [
           104.987921,
           97.999522,
-          94.940106
+          94.999231
         ]
       ],
       "manifold_status": "Error.NoError"
@@ -266,9 +266,9 @@
       "watertight": true,
       "consistent_winding": true,
       "components": 3,
-      "volume_mm3": 463.8426627986728,
-      "vertices": 2912,
-      "triangles": 5812,
+      "volume_mm3": 463.84266246029375,
+      "vertices": 2916,
+      "triangles": 5820,
       "non_two_manifold_edges": 0,
       "triangles_area_below_1e_10_mm2": 0,
       "min_triangle_area_mm2": 1.4603252998978813e-10,
@@ -290,21 +290,21 @@
       "watertight": true,
       "consistent_winding": true,
       "components": 2,
-      "volume_mm3": 88.2107548751434,
-      "vertices": 1432,
-      "triangles": 2856,
+      "volume_mm3": 88.21075502855302,
+      "vertices": 1422,
+      "triangles": 2836,
       "non_two_manifold_edges": 0,
       "triangles_area_below_1e_10_mm2": 0,
       "min_triangle_area_mm2": 7.059611108258977e-08,
       "bounds_mm": [
         [
           61.2,
-          6.618956,
+          6.624525,
           38.9
         ],
         [
           68.8,
-          11.913924,
+          11.914997,
           55.3
         ]
       ],
@@ -419,7 +419,7 @@
         [
           104.987921,
           97.999522,
-          94.940106
+          94.999231
         ]
       ],
       "starts_on_bed": true,
@@ -462,45 +462,50 @@
   ],
   "assemblies": {
     "Capoo_Body": {
-      "sum_part_volume_mm3": 124520.09296899123,
-      "union_volume_mm3": 124519.52541175968,
-      "union_components": 24,
+      "sum_part_volume_mm3": 126117.44889972443,
+      "union_volume_mm3": 126117.07864821937,
+      "union_components": 29,
       "union_status": "Error.NoError",
       "union_component_volumes_mm3": [
-        124519.5254118971,
-        -1.2290143902582429e-08,
+        126117.07864837792,
+        5.785350887591023e-11,
+        -1.2308316588161006e-08,
         -2.1604426136967447e-08,
         -2.3471272703190493e-09,
-        -8.038551213562783e-09,
-        -1.6649477033170434e-08,
-        -2.2160795420944623e-09,
+        -1.622242340459934e-10,
+        -6.875760072411197e-09,
+        -1.6656334575482212e-08,
+        -5.725159846203809e-09,
+        -9.275862855595562e-10,
+        -5.247170475897178e-09,
+        -1.5819383358817163e-08,
+        -2.223262907108392e-09,
+        -2.740721150029657e-09,
+        -8.174068089061848e-09,
         -1.8503493737220822e-09,
-        -1.2329942900013435e-09,
-        -6.433397703453636e-09,
-        -9.709228698806527e-10,
-        -3.50498001797225e-13,
-        -1.4806438741743477e-08,
-        3.950190730073189e-09,
+        -1.233344842921369e-09,
+        -3.497912057423005e-13,
+        -3.4043690089191614e-09,
         -1.1111075393088754e-09,
-        -1.1893965812248553e-09,
-        -9.428860581195408e-09,
-        -1.8393248257808636e-08,
+        -1.1893968032694602e-09,
+        -8.165401466087019e-09,
+        -1.8393249590076266e-08,
         -1.49331103038719e-09,
-        -3.5318584862276126e-09,
-        -1.6897030441498373e-09,
-        -1.943434968509905e-09,
-        -1.1773992891761509e-08,
-        -2.3746791200096595e-09
+        -3.5276744719814346e-09,
+        -8.152170050124141e-10,
+        -2.4266264553318706e-09,
+        -1.1810204370021893e-08,
+        -2.3837189999653674e-09
       ],
-      "stl_volume_mm3": 124520.08943394844,
-      "stl_relative_volume_difference": 4.529588326760201e-06,
+      "stl_volume_mm3": 126117.44572695692,
+      "stl_relative_volume_difference": 2.9106187797403303e-06,
       "pairwise_intersections": [
         {
           "parts": [
             "Body_Blue",
             "Eyes_Mouth_Black"
           ],
-          "volume_mm3": 1.8002109300548365e-06,
+          "volume_mm3": 1.6305931868302144e-06,
           "status": "Error.NoError"
         },
         {
@@ -508,7 +513,7 @@
             "Body_Blue",
             "Tongue_Drop_Pink"
           ],
-          "volume_mm3": 2.0449794506096779e-07,
+          "volume_mm3": 2.618083283583246e-07,
           "status": "Error.NoError"
         },
         {
@@ -516,7 +521,7 @@
             "Eyes_Mouth_Black",
             "Tongue_Drop_Pink"
           ],
-          "volume_mm3": 1.0324670742658813e-07,
+          "volume_mm3": 1.0630484137058314e-07,
           "status": "Error.NoError"
         }
       ]
@@ -597,7 +602,7 @@
     {
       "z": 12,
       "direction": "x",
-      "thickness_mm": 4.768664121197382
+      "thickness_mm": 4.768567497286597
     },
     {
       "z": 12,
@@ -607,7 +612,7 @@
     {
       "z": 34,
       "direction": "x",
-      "thickness_mm": 3.9844384933363983
+      "thickness_mm": 3.982591247577382
     },
     {
       "z": 34,
@@ -617,7 +622,7 @@
     {
       "z": 55,
       "direction": "x",
-      "thickness_mm": 7.054397050434261
+      "thickness_mm": 6.744986352495097
     },
     {
       "z": 55,
@@ -627,7 +632,7 @@
     {
       "z": 68,
       "direction": "x",
-      "thickness_mm": 16.149061940804273
+      "thickness_mm": 14.648867442007692
     },
     {
       "z": 68,
@@ -636,7 +641,7 @@
     },
     {
       "direction": "top_z",
-      "thickness_mm": 4.000774592989174
+      "thickness_mm": 3.998609352197903
     }
   ],
   "manufacturing_review": [
@@ -649,5 +654,5 @@
   ],
   "passed_primary_geometry": true,
   "passed_color_stls": true,
-  "max_3mf_color_overlap_mm3": 1.8002109300548365e-06
+  "max_3mf_color_overlap_mm3": 1.6305931868302144e-06
 }

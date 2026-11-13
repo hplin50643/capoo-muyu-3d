@@ -1,0 +1,268 @@
+{
+  "revision": "bilateral_symmetry_readback",
+  "symmetry_plane": "x = 0 mm in each local assembly coordinate system",
+  "method": "Reflect every vertex and triangle centroid over x=0; measure absolute closest distance to actual read-back triangle surface using VTK. Vertex-to-vertex distances are diagnostic only: triangulations can differ on the same surface.",
+  "intentional_exception": "Mouth-corner blood patch and its separate drop, including their material recesses in blue.",
+  "blood_source_sha256": "2e643559dac688142662ba07b6182900ceddac4313dc404fae16d95363b1bc69",
+  "blood_exclusion_boxes_mm": [
+    [
+      [
+        5.699999809265137,
+        -45.307342529296875,
+        45.20000076293945
+      ],
+      [
+        13.5,
+        -39.58500289916992,
+        55.79999923706055
+      ]
+    ],
+    [
+      [
+        -13.5,
+        -45.307342529296875,
+        45.20000076293945
+      ],
+      [
+        -5.699999809265137,
+        -39.58500289916992,
+        55.79999923706055
+      ]
+    ],
+    [
+      [
+        9.699999809265137,
+        -45.87547302246094,
+        38.400001525878906
+      ],
+      [
+        14.300000190734863,
+        -42.31061935424805,
+        44.400001525878906
+      ]
+    ],
+    [
+      [
+        -14.300000190734863,
+        -45.87547302246094,
+        38.400001525878906
+      ],
+      [
+        -9.699999809265137,
+        -42.31061935424805,
+        44.400001525878906
+      ]
+    ]
+  ],
+  "missing_required_meshes": [],
+  "checks": {
+    "body_without_blood": {
+      "file": "build\\symmetry\\Body_Without_Blood.stl",
+      "sha256": "f1793771c37cccad6f677925be696279f33b0de2178e7046426d6e32d5be39a2",
+      "mesh_vertices": 39184,
+      "mesh_triangles": 78368,
+      "watertight": true,
+      "tested_vertices_and_triangle_centroids": 117552,
+      "excluded_sample_count": 0,
+      "reflected_surface_distance_p50_p95_p99_max_mm": [
+        0.0,
+        2.6645352591003757e-15,
+        7.136584070361083e-15,
+        1.764011993434759e-06
+      ],
+      "worst_reflected_sample_xyz_mm": [
+        -28.179175694783527,
+        -37.667535146077476,
+        45.75397745768229
+      ],
+      "max_reflected_vertex_to_vertex_distance_mm": 0.0,
+      "surface_distance_tolerance_mm": 0.01,
+      "passed": true
+    },
+    "black_eyes_and_mouth": {
+      "file": "output\\color_parts\\Eyes_Mouth_Black.stl",
+      "sha256": "5a711e4f1edf27eecf810235b615fd4ee95efb100eb1db18f976459eb29c6a5a",
+      "mesh_vertices": 2585,
+      "mesh_triangles": 5158,
+      "watertight": true,
+      "tested_vertices_and_triangle_centroids": 7743,
+      "excluded_sample_count": 0,
+      "reflected_surface_distance_p50_p95_p99_max_mm": [
+        0.0,
+        8.242573138182275e-07,
+        0.00022596754348514953,
+        0.0008893216644377048
+      ],
+      "worst_reflected_sample_xyz_mm": [
+        -20.58278465270996,
+        -39.23455810546875,
+        53.473915100097656
+      ],
+      "max_reflected_vertex_to_vertex_distance_mm": 0.06169260345829722,
+      "surface_distance_tolerance_mm": 0.01,
+      "passed": true
+    },
+    "complete_mallet": {
+      "file": "output\\STL\\Heart_Mallet.stl",
+      "sha256": "59506e21a48c7a65d6510ae067b87675db33442cb70ab7db53f6072406bd720d",
+      "mesh_vertices": 14719,
+      "mesh_triangles": 29434,
+      "watertight": true,
+      "tested_vertices_and_triangle_centroids": 44153,
+      "excluded_sample_count": 0,
+      "reflected_surface_distance_p50_p95_p99_max_mm": [
+        0.0,
+        1.7763568394002505e-15,
+        4.482675837907384e-15,
+        0.00023136954676390877
+      ],
+      "worst_reflected_sample_xyz_mm": [
+        -3.5064872900644937,
+        26.56050682067871,
+        6.44448455174764
+      ],
+      "max_reflected_vertex_to_vertex_distance_mm": 0.0,
+      "surface_distance_tolerance_mm": 0.01,
+      "passed": true
+    },
+    "heart_pink": {
+      "file": "output\\color_parts\\Heart_Pink.stl",
+      "sha256": "7d5ade5b4382ea0b9597169db2ce640cdc633feaac8ed20cb775f693ddb2b91d",
+      "mesh_vertices": 15795,
+      "mesh_triangles": 31586,
+      "watertight": true,
+      "tested_vertices_and_triangle_centroids": 47381,
+      "excluded_sample_count": 0,
+      "reflected_surface_distance_p50_p95_p99_max_mm": [
+        0.0,
+        4.440892098500626e-16,
+        1.7763568394002505e-15,
+        0.0006810559605513122
+      ],
+      "worst_reflected_sample_xyz_mm": [
+        2.5451135635375977,
+        16.004169464111328,
+        19.60740852355957
+      ],
+      "max_reflected_vertex_to_vertex_distance_mm": 0.058223492688474314,
+      "surface_distance_tolerance_mm": 0.01,
+      "passed": true
+    },
+    "handle_wood": {
+      "file": "output\\color_parts\\Handle_Wood.stl",
+      "sha256": "e395ec3019e20e39f9a6715b2f61f670dc85eb90b59e71b37fcfd1d0faed5e9c",
+      "mesh_vertices": 2832,
+      "mesh_triangles": 5660,
+      "watertight": true,
+      "tested_vertices_and_triangle_centroids": 8492,
+      "excluded_sample_count": 0,
+      "reflected_surface_distance_p50_p95_p99_max_mm": [
+        0.0,
+        4.782987168225453e-15,
+        3.610455900483007e-05,
+        0.00041140300995516274
+      ],
+      "worst_reflected_sample_xyz_mm": [
+        -4.5187835693359375,
+        27.009540557861328,
+        11.468096733093262
+      ],
+      "max_reflected_vertex_to_vertex_distance_mm": 0.009944910295720526,
+      "surface_distance_tolerance_mm": 0.01,
+      "passed": true
+    },
+    "mallet_smile_white": {
+      "file": "output\\color_parts\\Smile_White.stl",
+      "sha256": "0fa048052e21162f5ff280b947ee4425e17f92130f8b549ed1c233b621b41444",
+      "mesh_vertices": 528,
+      "mesh_triangles": 1048,
+      "watertight": true,
+      "tested_vertices_and_triangle_centroids": 1576,
+      "excluded_sample_count": 0,
+      "reflected_surface_distance_p50_p95_p99_max_mm": [
+        0.0,
+        4.440892098500626e-16,
+        8.881784197001252e-16,
+        8.881784197001252e-16
+      ],
+      "worst_reflected_sample_xyz_mm": [
+        4.721304257710774,
+        14.300915082295736,
+        18.946412404378254
+      ],
+      "max_reflected_vertex_to_vertex_distance_mm": 0.0,
+      "surface_distance_tolerance_mm": 0.01,
+      "passed": true
+    },
+    "bottom_cap": {
+      "file": "output\\STL\\Bottom_Cap.stl",
+      "sha256": "062f2249f493c25415c2f1594a2874be582a1665dcab7799fb8c3574daf0e32b",
+      "mesh_vertices": 768,
+      "mesh_triangles": 1532,
+      "watertight": true,
+      "tested_vertices_and_triangle_centroids": 2300,
+      "excluded_sample_count": 0,
+      "reflected_surface_distance_p50_p95_p99_max_mm": [
+        0.0,
+        0.0,
+        0.0,
+        5.551115123125783e-17
+      ],
+      "worst_reflected_sample_xyz_mm": [
+        27.738857905069988,
+        -0.45387597878774005,
+        1.3333333333333333
+      ],
+      "max_reflected_vertex_to_vertex_distance_mm": 0.0,
+      "surface_distance_tolerance_mm": 0.01,
+      "passed": true
+    },
+    "delivered_body_outside_blood": {
+      "file": "output\\STL\\Capoo_Body.stl",
+      "sha256": "25d128e89b7e2667614cd6ee3b419a48a62e56d9485741211fe7eacf7ba38d3a",
+      "mesh_vertices": 39657,
+      "mesh_triangles": 79314,
+      "watertight": true,
+      "tested_vertices_and_triangle_centroids": 114693,
+      "excluded_sample_count": 4278,
+      "reflected_surface_distance_p50_p95_p99_max_mm": [
+        0.0,
+        2.5121479338940403e-15,
+        3.972054645195637e-15,
+        0.0008297954430295035
+      ],
+      "worst_reflected_sample_xyz_mm": [
+        22.416297912597656,
+        -39.832298278808594,
+        49.562355041503906
+      ],
+      "max_reflected_vertex_to_vertex_distance_mm": 1.525989111416112,
+      "surface_distance_tolerance_mm": 0.01,
+      "passed": true
+    },
+    "blue_material_outside_blood": {
+      "file": "output\\color_parts\\Body_Blue.stl",
+      "sha256": "97f5d2d67f1e289404d307e1dc9ebec6a66207301301803c6fce7ace758610c2",
+      "mesh_vertices": 39881,
+      "mesh_triangles": 79762,
+      "watertight": true,
+      "tested_vertices_and_triangle_centroids": 115177,
+      "excluded_sample_count": 4466,
+      "reflected_surface_distance_p50_p95_p99_max_mm": [
+        0.0,
+        2.5121479338940403e-15,
+        5.0242958677880805e-15,
+        0.00021046743191135083
+      ],
+      "worst_reflected_sample_xyz_mm": [
+        -23.160215377807617,
+        -32.611778259277344,
+        61.02947998046875
+      ],
+      "max_reflected_vertex_to_vertex_distance_mm": 1.825458555653043,
+      "surface_distance_tolerance_mm": 0.01,
+      "passed": true
+    }
+  },
+  "passed": true
+}

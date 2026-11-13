@@ -1,11 +1,45 @@
 {
-  "revision": "v5_raised_blood_bilateral_body",
+  "revision": "v6_rounded_ear_roots",
   "units": "mm",
   "reference_images": [
     "scimgn2QXCx.webp",
-    "20261110product00448..jpg"
+    "20261110product00448..jpg",
+    "YSSRYEWcO19LNrIcAUo_m.webp"
   ],
   "design": {
+    "ear_geometry": {
+      "revision": "v6_rounded_ear_roots",
+      "reference": "YSSRYEWcO19LNrIcAUo_m.webp",
+      "construction": "ellipsoidal ears with wider lateral shoulder blending",
+      "ear_centres_mm": [
+        [
+          -25,
+          0,
+          68
+        ],
+        [
+          25,
+          0,
+          68
+        ]
+      ],
+      "ear_axes_mm": [
+        20.0,
+        17.0,
+        27.0
+      ],
+      "central_blend_parameter_mm": 5.0,
+      "lateral_blend_parameter_mm": 12.0,
+      "blend_transition_abs_x_mm": [
+        30.0,
+        42.0
+      ],
+      "blend_note": "implicit-field blend parameters, not constant physical fillet radii",
+      "nominal_width_mm": 100.0,
+      "nominal_top_z_mm": 95.0,
+      "symmetry_plane": "x=0",
+      "inner_chamber": "unchanged v5 inner ellipsoid and floor"
+    },
     "blood_shift_up_mm": 3.0,
     "blood_centres_xz_mm": [
       [
@@ -79,60 +113,60 @@
   "meshes": [
     {
       "name": "Capoo_Body",
-      "triangles": 83026,
-      "vertices": 41513,
+      "triangles": 79314,
+      "vertices": 39657,
       "watertight": true,
       "winding_consistent": true,
-      "volume_mm3": 124520.08947652955,
+      "volume_mm3": 126117.44563616649,
       "bounds_mm": [
         [
-          -49.98792122310698,
+          -49.98792122320441,
           -45.99993173325603,
           0.0
         ],
         [
-          49.98792122310698,
+          49.98792122320441,
           45.99952227689063,
-          94.94010616631361
+          94.99923122331911
         ]
       ],
       "size_mm": [
-        99.97584244621396,
+        99.97584244640882,
         91.99945401014665,
-        94.94010616631361
+        94.99923122331911
       ],
       "components": 1
     },
     {
       "name": "Body_Blue",
-      "triangles": 84118,
-      "vertices": 42065,
+      "triangles": 80422,
+      "vertices": 40217,
       "watertight": true,
       "winding_consistent": true,
-      "volume_mm3": 123968.03967827198,
+      "volume_mm3": 125565.39555717185,
       "bounds_mm": [
         [
-          -49.98792122310698,
+          -49.98792122320441,
           -45.99993173325603,
           0.0
         ],
         [
-          49.98792122310698,
+          49.98792122320441,
           45.99952227689063,
-          94.94010616631361
+          94.99923122331911
         ]
       ],
       "size_mm": [
-        99.97584244621396,
+        99.97584244640882,
         91.99945401014665,
-        94.94010616631361
+        94.99923122331911
       ],
       "components": 4
     },
     {
       "name": "Eyes_Mouth_Black",
-      "triangles": 5812,
-      "vertices": 2912,
+      "triangles": 5820,
+      "vertices": 2916,
       "watertight": true,
       "winding_consistent": true,
       "volume_mm3": 463.8426618744482,
@@ -157,26 +191,26 @@
     },
     {
       "name": "Tongue_Drop_Pink",
-      "triangles": 2856,
-      "vertices": 1432,
+      "triangles": 2836,
+      "vertices": 1422,
       "watertight": true,
       "winding_consistent": true,
       "volume_mm3": 88.21075338258008,
       "bounds_mm": [
         [
           6.199999999999999,
-          -45.381044326534315,
+          -45.375474528762744,
           38.9
         ],
         [
           13.8,
-          -40.08607557913884,
+          -40.08500279754375,
           55.3
         ]
       ],
       "size_mm": [
         7.600000000000001,
-        5.2949687473954725,
+        5.290471731218993,
         16.4
       ],
       "components": 2
@@ -345,7 +379,7 @@
         "Body_Blue",
         "Eyes_Mouth_Black"
       ],
-      "overlap_mm3": -7.61437557428822e-15
+      "overlap_mm3": -6.614726639347584e-15
     },
     {
       "assembly": "Capoo_Body",
@@ -353,7 +387,7 @@
         "Body_Blue",
         "Tongue_Drop_Pink"
       ],
-      "overlap_mm3": -1.0571067531731418e-15
+      "overlap_mm3": -1.646471483779296e-15
     },
     {
       "assembly": "Capoo_Body",
@@ -361,7 +395,7 @@
         "Eyes_Mouth_Black",
         "Tongue_Drop_Pink"
       ],
-      "overlap_mm3": 1.0521097881799335e-15
+      "overlap_mm3": 3.885780586188048e-16
     },
     {
       "assembly": "Heart_Mallet",
@@ -393,9 +427,9 @@
     "mesh_parts": [
       {
         "name": "Capoo_Body",
-        "vertices": 46409,
-        "triangles": 92786,
-        "volume_mm3": 124520.09296897461,
+        "vertices": 44555,
+        "triangles": 89078,
+        "volume_mm3": 126117.44889965898,
         "bounds_mm": [
           [
             -49.987921,
@@ -405,7 +439,7 @@
           [
             49.987921,
             45.999522,
-            94.940106
+            94.999231
           ]
         ],
         "watertight": true,
