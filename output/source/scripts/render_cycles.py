@@ -126,7 +126,7 @@ def main():
     parser.add_argument("--transparent", action="store_true")
     parser.add_argument("--save-blend", action="store_true")
     parser.add_argument("--fit-camera", type=Path, help="Landmark-fit JSON; preserves its full pixel projection")
-    parser.add_argument("--fit-view", choices=["a", "b", "c"])
+    parser.add_argument("--fit-view", choices=["a", "b"])
     parser.add_argument("--fit-scale", type=float, default=1.5, help="Supersampling relative to reference crop pixels")
     args = parser.parse_args()
     fitted = None
@@ -139,8 +139,7 @@ def main():
             parser.error("Full-pixel fitted renderer currently supports orthographic fits")
         args.yaw = fitted["parameters"]["yaw"]
         args.elevation = fitted["parameters"]["elevation"]
-        image_sizes = fit_report.get("reference_image_sizes", {"a": (1040, 1024), "b": (910, 970)})
-        crop_width, crop_height = image_sizes[args.fit_view]
+        crop_width, crop_height = {"a": (1040, 1024), "b": (910, 970)}[args.fit_view]
         args.width, args.height = round(crop_width*args.fit_scale), round(crop_height*args.fit_scale)
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene = bpy.context.scene

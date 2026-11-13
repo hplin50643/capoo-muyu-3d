@@ -10,18 +10,17 @@ from three_mf import validate_3mf
 OUT=ROOT/'output'
 
 README='''咖波木魚｜3D列印模型
-版本：v6 耳根與肩部圓弧修訂／2026-11-13　單位：mm　建議保持100%比例
+版本：v5 血跡上移與左右對稱修訂／2026-11-13　單位：mm　建議保持100%比例
 
-依專案中的三張參考照片重建外觀。背面與內部結構依列印需求設計，並非原廠工程檔。
-本版依新增照片調整耳根與肩部輪廓，減少耳朵向下延伸造成的筆直側邊，讓耳朵與圓潤身體平滑銜接。
-嘴角血斑與下方血滴沿用v5一同上移3.0 mm的位置，保留兩者相對位置與大小。
+依專案中的兩張參考照片重建外觀。背面與內部結構依列印需求設計，並非原廠工程檔。
+本版將嘴角血斑與下方血滴一同上移3.0 mm，保留兩者相對位置與大小。
 身體、雙耳、雙眼、黑色嘴線與開口以x=0中線鏡射建模；血跡及對應的鑲嵌凹槽是刻意保留的不對稱區域。
 敲棒的愛心、手柄、笑臉與底蓋也以各自的x=0中線鏡射，保持左右對稱。
 左右端孔沿用已確認的圓柱鑽孔：直徑16 mm，孔軸水平，孔心和橫槽中線同在z=20.5 mm。
 兩孔沿外殼兩側朝內鑽入，各與正前方成60度；正對孔軸的截面是真圓，斜視自然呈橢圓。
 整個切孔的三維形狀沿z=20.5 mm上下鏡射，左右也鏡射；兩端沒有上下偏置或獨立拉長的尖端。
-眼睛沿用內傾比例，黑色嘴線保持左右鏡射；愛心與已確認的聲孔設計沿用前版。
-既有照片對照沿用v4估計的相機；本次耳部對照另標明使用的正面或照片視角，並保留前後模型相同的視角與比例。
+眼睛沿用內傾比例，黑色嘴線改為左右鏡射；愛心、耳朵與身體保留既有圓潤外形。
+照片對照沿用v4依五官、耳頂與外輪廓估計的相機方向及畫面位置，不因本次血跡調整重新擬合。
 原照片未提供鏡頭資料，對齊視角仍有估計誤差；模型並非原商品的精密掃描。
 
 一、選擇檔案
@@ -38,19 +37,16 @@ STL/Heart_Mallet.stl：一體式敲棒，約34 × 150 × 20 mm，已平放。
   愛心頭本身約34 mm寬、27.76 mm高、20 mm厚，保留鼓起曲面。
 STL/Bottom_Cap.stl：底蓋，外徑55.5 mm，高6 mm。
 color_parts/：保留原座標的各色STL，供不支援3MF顏色的切片器使用。
-preview.png、preview_v6.png：本版實際網格的高清渲染。
-body_detail_v6.png：木魚本體的實際網格近照，方便檢視耳根與肩部輪廓。
-ear_comparison_v6.png：新增參考照片及耳部調整前後的實際網格對照。
-blood_position_v5.png／json：保留的v4到v5血跡位置調整歷史紀錄，不代表本版耳部外形。
-bilateral_symmetry_v6.json：左右鏡射檢查，區分血跡與其他外形。
-ear_profile_v6.json：本版耳根與肩部輪廓的網格量測。
+preview.png、preview_v5.png：本版實際網格的高清渲染。
+body_detail_v5.png：木魚本體的實際網格近照，方便檢視血跡位置與外形。
+blood_position_v5.png：嘴角血跡調整前後的實際網格近照。
+bilateral_symmetry_v5.json：左右鏡射檢查，區分血跡與其他外形。
 opening_symmetry_v4.png：圓孔截面、水平孔軸與共同中線的對稱檢查圖。
 opening_mesh_check_v4.png：沿孔軸量測實際STL的圓孔輪廓。
 views.png、cutaway.png：多視圖與內部剖面。
 reference_comparison.png、heart_comparison.png：照片與本版實際網格的外形對照。
 opening_comparison_v4.png：照片與模型使用相同視角映射、相同裁切範圍的缺口近照。
-camera_alignment_v4.png、camera_fit_v4.json：沿用的v4相機對位依據與估計誤差，並非本版耳部或血滴位置量測。
-camera_alignment_v6.png、camera_fit_v6.json：新增參考照片的估計視角與對位依據。
+camera_alignment_v4.png、camera_fit_v4.json：沿用的v4相機對位依據與估計誤差，並非本版血滴位置量測。
 source/scripts/：建模、格式驗證、預覽與試切程式。
 
 二、彩色3MF怎麼用
@@ -101,7 +97,7 @@ source/scripts/：建模、格式驗證、預覽與試切程式。
 所有主STL及分色STL重新讀回後：封閉、面向一致，未發現退化面。
 標準3MF以lib3mf嚴格讀回，0 warnings；三個主STL均為單一連通實體，分色零件保留組裝座標。
 顏色區域經布林分割，只有浮點舍入量級的交疊；底蓋與木魚沒有體積干涉。
-主要軀幹代表殼厚約4–4.8 mm；耳根與肩部厚度隨圓潤外形變化，實際取樣見independent_qa.json。前槽和底孔均通往同一內腔。
+主要軀幹代表殼厚約4–4.8 mm；耳根及相鄰肩部較厚，取樣約5.6–16.2 mm。前槽和底孔均通往同一內腔。
 PrusaSlicer 2.9.7已成功試切三個主STL：0.4 mm噴嘴／0.2 mm層高／3牆／15%填充。
   木魚與敲棒採45度自動snug支撐；底蓋無支撐；三檔均exit 0，無warning/error/repair提示。
   此次通用設定的木魚支撐量偏多，請依實際設備檢查並調整。
@@ -109,8 +105,7 @@ PrusaSlicer 2.9.7已成功試切三個主STL：0.4 mm噴嘴／0.2 mm層高／3�
 塑膠中空結構的敲擊音色受材料、填充、支撐清理和底蓋固定影響，不保證等同木製木魚或照片商品。
 validation.json、independent_qa.json、slice_check.json提供詳細紀錄；測試G-code沒有放進交付包。
 opening_symmetry_v4.json提供真圓截面、孔心同高與上下鏡射檢查。
-bilateral_symmetry_v6.json提供本版實際網格的左右對稱檢查與數值誤差。
-ear_profile_v6.json提供耳根與肩部曲線量測；照片視角與遮擋會影響輪廓比較。
+bilateral_symmetry_v5.json提供本版實際網格的左右對稱檢查與數值誤差。
 prusa_compatibility.json及bambu_compatibility.json記錄專用3MF的實際讀回結果。
 
 六、重新生成
@@ -123,10 +118,10 @@ prusa_compatibility.json及bambu_compatibility.json記錄專用3MF的實際讀�
 build_capoo.py會同時生成標準Color與Prusa專用版本，原components中間資料在build/component_source。
 Orca專用版另用export_bambu.py產生並由Orca回存，需另備Windows版OrcaSlicer：
   python scripts/export_bambu.py build/component_source/Capoo_Muyu_Color.3mf output/Capoo_Muyu_Bambu_Orca.3mf "你的OrcaSlicer.exe路徑"
-建模參數位於build_capoo.py、body_shape_v6.py與heart_shape_v2.py；radial_circle_slot_v4.py定義水平真圓孔、對稱中心槽與外緣圓滑過渡。
+建模參數位於build_capoo.py、body_shape_v2.py與heart_shape_v2.py；radial_circle_slot_v4.py定義水平真圓孔、對稱中心槽與外緣圓滑過渡。
 各色塊共享同一組裝座標。
 高清Cycles預覽另外需要Python bpy套件，使用render_cycles.py；一般建模與VTK預覽不需要它。
-重新產生照片對照圖時，需另將專案中的三張原始參考照片放在source目錄。
+重新產生照片對照圖時，需另將專案中的兩張原始參考照片放在source目錄。
 試切程式需要另外下載官方portable PrusaSlicer，參見scripts/slice_smoke.py。
 
 格式參考
@@ -190,12 +185,12 @@ def main():
     geometry_report['three_mf_validation_file']='Capoo_Muyu_Color.3mf'
     (OUT/'validation.json').write_text(json.dumps(geometry_report,indent=2),encoding='utf-8')
     # Include hashes so the validated files are unambiguously identified.
-    old_previews={f'{stem}_v{version}.{extension}' for stem in ['preview','body_detail'] for version in range(1,6) for extension in ['png','json']}
-    files=[p for p in OUT.rglob('*') if p.is_file() and p.suffix not in ['.zip','.pyc'] and p.name not in old_previews|{'SHA256SUMS.txt','render_manifest_v5.json','bilateral_symmetry_v5.json'}]
+    old_previews={f'{stem}_v{version}.{extension}' for stem in ['preview','body_detail'] for version in range(1,5) for extension in ['png','json']}
+    files=[p for p in OUT.rglob('*') if p.is_file() and p.suffix not in ['.zip','.pyc'] and p.name not in old_previews|{'SHA256SUMS.txt'}]
     checks='\n'.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.relative_to(OUT).as_posix() for p in sorted(files))+'\n'
     (OUT/'SHA256SUMS.txt').write_text(checks,encoding='utf-8')
     files.append(OUT/'SHA256SUMS.txt')
-    archive=OUT/'Capoo_Muyu_Print_Package_v6.zip'
+    archive=OUT/'Capoo_Muyu_Print_Package_v5.zip'
     with ZipFile(archive,'w',ZIP_DEFLATED,compresslevel=8) as z:
         for p in sorted(files):z.write(p,p.relative_to(OUT).as_posix())
     with ZipFile(archive) as z: assert z.testzip() is None

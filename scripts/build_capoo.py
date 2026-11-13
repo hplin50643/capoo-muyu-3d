@@ -10,7 +10,7 @@ from skimage.measure import marching_cubes
 from shapely.geometry import Polygon, LineString, Point
 from shapely import affinity, contains_xy, distance, points
 from three_mf import export_three_mf, export_prusa_three_mf, validate_3mf
-from body_shape_v6 import outer_sdf, inner_sdf, design_metadata as ear_design_metadata
+from body_shape_v2 import outer_sdf, inner_sdf
 from heart_shape_v2 import make_head, make_front_skin, EQUATOR_Z
 from radial_circle_slot_v4 import rounded_radial_envelope_field, design_metadata as slot_design_metadata
 
@@ -148,7 +148,7 @@ def verify(name, solid):
 
 def main():
     if '--reuse-cache' in sys.argv:
-        cache=np.load(BUILD/'production_v6_raw.npz')
+        cache=np.load(BUILD/'production_v5_raw.npz')
         def cached(label):
             return manifold(trimesh.Trimesh(cache[label+'_vertices'],cache[label+'_faces'],process=False))
         bodyparts=[(name,cached(name),color) for name,color in [('Body_Blue','blue'),('Eyes_Mouth_Black','black'),('Tongue_Drop_Pink','pink')]]
@@ -161,7 +161,7 @@ def main():
     raw={}
     for label,solid,_color in bodyparts+malletparts+[('Cap_Blue',cap,'blue'),('Capoo_Body',body,'blue'),('Heart_Mallet',mallet,'pink'),('Inner_Chamber',inner,'blue')]:
         mesh=tri(solid);raw[label+'_vertices']=mesh.vertices;raw[label+'_faces']=mesh.faces
-    np.savez_compressed(BUILD/'production_v6_raw.npz',**raw)
+    np.savez_compressed(BUILD/'production_v5_raw.npz',**raw)
     log('Exporting print meshes and color volumes')
     reports=[]; scene={'assemblies':[]}; assemblies=[]
     entries=[('Capoo_Body',bodyparts,body,(55,52,0)),('Heart_Mallet',malletparts,mallet,(132,5,0)),('Bottom_Cap',[('Cap_Blue',cap,'blue')],cap,(58,136,0))]
@@ -218,7 +218,7 @@ def main():
         single={**asm,'translation':(0,0,0)}
         export_three_mf(OUT/(asm['name']+'_Color.3mf'),[single],component_source_path=BUILD/'component_source'/(asm['name']+'_Color.3mf'))
         export_prusa_three_mf(OUT/(asm['name']+'_Prusa.3mf'),[single])
-    (OUT/'validation.json').write_text(json.dumps({'revision':'v6_rounded_ear_roots','units':'mm','reference_images':['scimgn2QXCx.webp','20261110product00448..jpg','YSSRYEWcO19LNrIcAUo_m.webp'],'design':{'ear_geometry':ear_design_metadata(),'blood_shift_up_mm':3.0,'blood_centres_xz_mm':[[9.6,50.5],[12.0,41.4]],'bilateral_plane':'x=0; one simplified half mirrored before asymmetric blood inlay','body_nominal_wall_mm':4.0,'floor_mm':4.0,'front_slot_core_height_mm':4.6,'front_slot_outer_height_mm_approx':6.2,'slot_end_core_height_mm':16.0,'circular_bore_geometry':slot_design_metadata(),'rounded_envelope_grid_mm':.3,'slot_lip_nominal_radius_parameter_mm':.8,'eye_radii_mm':[5.1,8.1],'eye_top_inward_tilt_degrees':26,'eye_relief_mm':.2,'cleanout_diameter_mm':50,'cap_radial_clearance_mm':.25,'inlay_embed_mm':1.2,'facial_relief_mm':.45,'heart_face_relief_mm':.3,'heart_width_mm':34,'heart_length_mm':27.76,'heart_thickness_mm_approx':20},'meshes':reports,'color_part_overlaps':overlaps,'three_mf':report3mf},indent=2),encoding='utf-8')
+    (OUT/'validation.json').write_text(json.dumps({'revision':'v5_raised_blood_bilateral_body','units':'mm','reference_images':['scimgn2QXCx.webp','20261110product00448..jpg'],'design':{'blood_shift_up_mm':3.0,'blood_centres_xz_mm':[[9.6,50.5],[12.0,41.4]],'bilateral_plane':'x=0; one simplified half mirrored before asymmetric blood inlay','body_nominal_wall_mm':4.0,'floor_mm':4.0,'front_slot_core_height_mm':4.6,'front_slot_outer_height_mm_approx':6.2,'slot_end_core_height_mm':16.0,'circular_bore_geometry':slot_design_metadata(),'rounded_envelope_grid_mm':.3,'slot_lip_nominal_radius_parameter_mm':.8,'eye_radii_mm':[5.1,8.1],'eye_top_inward_tilt_degrees':26,'eye_relief_mm':.2,'cleanout_diameter_mm':50,'cap_radial_clearance_mm':.25,'inlay_embed_mm':1.2,'facial_relief_mm':.45,'heart_face_relief_mm':.3,'heart_width_mm':34,'heart_length_mm':27.76,'heart_thickness_mm_approx':20},'meshes':reports,'color_part_overlaps':overlaps,'three_mf':report3mf},indent=2),encoding='utf-8')
     # Save an actual section for technical preview, with all visible colors retained.
     section=body^cube((120,60,120),(-60,-60,0))
     tri(section).export(BUILD/'section.ply')

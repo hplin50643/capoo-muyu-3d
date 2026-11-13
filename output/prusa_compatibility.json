@@ -45,11 +45,11 @@
             [
               49.987921,
               45.999522,
-              94.999231
+              94.940106
             ]
           ],
           "extruder": 1,
-          "triangles": 80422
+          "triangles": 84118
         },
         "Eyes_Mouth_Black": {
           "bounds_mm": [
@@ -65,23 +65,23 @@
             ]
           ],
           "extruder": 2,
-          "triangles": 5820
+          "triangles": 5812
         },
         "Tongue_Drop_Pink": {
           "bounds_mm": [
             [
               6.2,
-              -45.375475,
+              -45.381044,
               38.9
             ],
             [
               13.8,
-              -40.085003,
+              -40.086076,
               55.3
             ]
           ],
           "extruder": 3,
-          "triangles": 2836
+          "triangles": 2856
         }
       },
       "palette": [
@@ -108,11 +108,11 @@
             [
               104.987921,
               97.999522,
-              94.999231
+              94.940106
             ]
           ],
           "extruder": 1,
-          "triangles": 80422
+          "triangles": 84118
         },
         "Eyes_Mouth_Black": {
           "bounds_mm": [
@@ -128,23 +128,23 @@
             ]
           ],
           "extruder": 2,
-          "triangles": 5820
+          "triangles": 5812
         },
         "Tongue_Drop_Pink": {
           "bounds_mm": [
             [
               61.2,
-              6.624525,
+              6.618956,
               38.9
             ],
             [
               68.8,
-              11.914997,
+              11.913924,
               55.3
             ]
           ],
           "extruder": 3,
-          "triangles": 2836
+          "triangles": 2856
         },
         "Heart_Pink": {
           "bounds_mm": [

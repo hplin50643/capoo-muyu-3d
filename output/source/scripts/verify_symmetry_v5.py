@@ -75,7 +75,7 @@ def main():
     checks['delivered_body_outside_blood']=inspect(ROOT/'output/STL/Capoo_Body.stl',boxes)
     checks['blue_material_outside_blood']=inspect(ROOT/'output/color_parts/Body_Blue.stl',boxes)
     missing=[name for name,path in targets.items() if not path.exists()]
-    report={'revision':'bilateral_symmetry_readback',
+    report={'revision':'v5_blood_position_and_bilateral_symmetry',
         'symmetry_plane':'x = 0 mm in each local assembly coordinate system',
         'method':'Reflect every vertex and triangle centroid over x=0; measure absolute closest distance to actual read-back triangle surface using VTK. Vertex-to-vertex distances are diagnostic only: triangulations can differ on the same surface.',
         'intentional_exception':'Mouth-corner blood patch and its separate drop, including their material recesses in blue.',
