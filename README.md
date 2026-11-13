@@ -13,7 +13,7 @@
 - `output/*_Prusa.3mf`：PrusaSlicer 多零件彩色專案。
 - `output/*_Bambu_Orca.3mf`：Bambu／Orca 格式，已用 OrcaSlicer 實際讀回驗證。
 - `output/*_Color.3mf`：標準彩色交換格式；`output/color_parts/` 保留分色 STL。
-- `scripts/`：建模、渲染、相容性檢查與試切程式；兩張根目錄圖片為外觀參考。
+- `scripts/`：建模、渲染、相容性檢查與試切程式；根目錄商品照片保留作為外觀參考。
 
 所有主模型與分色 STL 均已檢查封閉性；12 個 3MF 嚴格讀回通過。木魚、敲棒與底蓋已用通用設定完成試切，尚未實體列印。切片前請選擇自己的機型與耗材，依列印說明配置支撐；此儲存庫不含可直接送至印表機的 G-code。
 
